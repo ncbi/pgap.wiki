@@ -23,26 +23,3 @@ prerequisites below.
 (cwl) ~/pgap-2018-09-18.build3030-beta$ cat input.yaml MG37/input.yaml > mg37_input.yaml
 (cwl) ~/pgap-2018-09-18.build3030-beta$ ./wf_pgap_simple.cwl mg37_input.yaml
 ```
-# Installation
-
-## Retrieving the CWL code
-
-The CWL software is available at GitHub at
-https://github.com/ncbi/pgap. Download source code package for
-the latest release, which is located at
-https://github.com/ncbi/pgap/releases, and extract the code.
-
-```shell
-(cwl) ~$ wget -qO- https://github.com/ncbi/pgap/archive/2018-09-18.build3030-beta.tar.gz | tar xvz
-```
-
-## Download the Supplemental Data
-
-The supplemental data is stored on S3. It is versioned, and must match
-the CWL and Docker versions. A handy script to download the matching
-version is provided in the CWL source tree. This will download and
-extract the data to the input subdirectory.
-
-```shell
-(cwl) ~/pgap-2018-09-18.build3030-beta$ ./scripts/fetch_supplemental_data.sh
-```
