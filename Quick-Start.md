@@ -9,7 +9,7 @@ cwltool.
 
 These instructions assume that you have a python virtualenv, pip, and
 docker installed. We provide more details about how to install these
-prerequisites below.
+prerequisites in the [installation guide](Installation).
 
 ```shell
 ~$ python3 -m venv cwl
