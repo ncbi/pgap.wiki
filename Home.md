@@ -15,3 +15,12 @@ methods. The first version of NCBI Prokaryotic Genome Automatic
 Annotation Pipeline (PGAAP; see Pubmed Article) developed in 2005 has
 been replaced with an upgraded version that is capable of processing a
 larger data volume.
+
+# Table of Contents
+
+* [Quick Start](Quick-Start)
+* [Installation](Installation)
+* [Running your own genomes](Running-your-own-genomes)
+* [Output Files](Output-Files)
+* [References](References)
+* [Licensing Terms](Licensing-Terms)
