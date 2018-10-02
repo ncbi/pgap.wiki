@@ -33,7 +33,6 @@ The `input.yaml` file contains user parameters for the CWL pipeline. The file fo
 1. **fasta** location of the fasta file.
 1. **taxid** the organism ID from NCBI's taxonomy database.
 1. **gc_assm_name** the name of genome.
-1. **completeness**: Either *complete* or *???*
 
 ## genome.template
 
