@@ -8,21 +8,21 @@ An example MG37 genome is provided with the CWL source, and a boilerplate suitab
 
 To use PGAP with your data, perform the following steps.
 
-1. Copy the skeleton_genome directory to a new directory.
-1. Place a fasta file containing your genome into this new directory.
-1. Edit the input.yaml file (see below).
-1. Edit the genome.template file (see below).
-1. Concatenate the main input file and the genome specific files together.
+1. Copy the user_genome directory to a new directory.
+1. Place a (multi)fasta file, [new sequence], containing your genome into this new directory.
+1. Edit the genome.yaml file (see instructions below).
+1. Edit the genome.template file (see instructions below).
+1. Concatenate the main input file and the genome specific yaml files together.
 1. Run the pipeline using this new, combined input file.
 
 ## Example Shell Code
 
 ```shell
-(cwl) $ cp -r skeleton_genome [new genome]
-(cwl) $ cp my_genome.fasta [new genome]/genome.fa
-(cwl) $ nano -w [new genome]/input.yaml
+(cwl) $ cp -r user_genome [new genome]
+(cwl) $ cp [new sequence].fasta [new genome]/genome.fa
+(cwl) $ nano -w [new genome]/genome.yaml
 (cwl) $ nano -w [new genome]/genome.template
-(cwl) $ cat input.yaml [new genome]/input.yaml > [new genome]_input.yaml
+(cwl) $ cat input.yaml [new genome]/genome.yaml > [new genome]_input.yaml
 (cwl) $ ./wf_pgap_simple.cwl [new genome]_input.yaml
 ```
 ## input.yaml
