@@ -43,6 +43,19 @@ The `genome.template` file is an [ASN.1 Text](https://www.ncbi.nlm.nih.gov/Struc
    1. List of authors for citation.
    1. date
 1. Seqdesc - source
-   1. A taxonomy description block with information from NCBI's taxonomy database.
+   1. A taxonomy description block with information from NCBI's taxonomy database. See the [Taxonomy Information](#-taxonomy-information) section below.
 1. Seqdesc - molinfo
-   1. Information about the genomic molecule. 
+   1. Information about the genomic molecule.
+
+# <a name="taxid"></a> Taxonomy information
+
+How to find the taxid and the genetic code for your organism of interest in NCBI taxonomy?
+
+1. Go to:  https://www.ncbi.nlm.nih.gov/taxonomy
+1. Enter the genus species in the search box and press Search
+1. Click on the result
+1. Click on the species name (top link)
+1. On the resulting page:
+   1. The Taxonomy ID is the taxid required in the genome.yaml and genome.template files
+   1. The Genetic code required in the genome.template is the Translation table number, 11 for most bacteria.
+   1. For example, the taxid for Acinetobacter baumannii 470 and its genetic code is 11.
