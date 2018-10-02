@@ -1,4 +1,3 @@
-Intro, above overview. I'd like to stress that the users will not be able to submit to GenBank. How about
 Yes, you can run PGAP on your favorite genome! This page describes how to do it now, while we are working on simplifying the process.
 
 Please keep in mind that you will NOT be able to submit the produced data to GenBank (or ENA or DDBJ). Adherence to GenBank standards is another thing we are working on.
