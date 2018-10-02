@@ -1,10 +1,13 @@
-While we are working on a procedure to simplify the process of running this pipeline on your own genomes, please use the following instructions to do so.
+Intro, above overview. I'd like to stress that the users will not be able to submit to GenBank. How about
+Yes, you can run PGAP on your favorite genome! This page describes how to do it now, while we are working on simplifying the process.
+
+Please keep in mind that you will NOT be able to submit the produced data to GenBank (or ENA or DDBJ). Adherence to GenBank standards is another thing we are working on.
 
 ## Overview
 
 The input.yaml file provides most of the required input parameters for the data in the input subdirectory. The other parameters are specific to the genome being annotated, and must be provided by the user. 
 
-An example MG37 genome is provided with the CWL source, and a boilerplate suitable for using with a new genome is provided in the `skeleton_genome` directory. Additional example genomes may be downloaded from [http://pgap-data.s3.amazonaws.com/test_genomes.tgz](http://pgap-data.s3.amazonaws.com/test_genomes.tgz)
+An example MG37 genome is provided with the CWL source, and a boilerplate suitable for using with a new genome is provided in the `user_genome` directory. Additional example genomes may be downloaded from [http://pgap-data.s3.amazonaws.com/test_genomes.tgz](http://pgap-data.s3.amazonaws.com/test_genomes.tgz)
 
 To use PGAP with your data, perform the following steps.
 
@@ -25,13 +28,13 @@ To use PGAP with your data, perform the following steps.
 (cwl) $ cat input.yaml [new genome]/genome.yaml > [new genome]_input.yaml
 (cwl) $ ./wf_pgap_simple.cwl [new genome]_input.yaml
 ```
-## input.yaml
+## genome.yaml
 
-The `input.yaml` file contains user parameters for the CWL pipeline. The file format is [YAML](http://yaml.org/) and it contains the following entries:
+The `genome.yaml` file contains user parameters for the CWL pipeline. The file format is [YAML](http://yaml.org/) and it contains the following entries:
 
 1. **submit_block_template** location of template file.
 1. **fasta** location of the fasta file.
-1. **taxid** the organism ID from NCBI's taxonomy database.
+1. **taxid** the organism ID from NCBI's taxonomy database. See the [Taxonomy Information](#-taxonomy-information) section below.
 1. **gc_assm_name** the name of genome.
 
 ## genome.template
@@ -58,4 +61,4 @@ How to find the taxid and the genetic code for your organism of interest in NCBI
 1. On the resulting page:
    1. The Taxonomy ID is the taxid required in the genome.yaml and genome.template files
    1. The Genetic code required in the genome.template is the Translation table number, 11 for most bacteria.
-   1. For example, the taxid for Acinetobacter baumannii 470 and its genetic code is 11.
+   1. For example, the taxid for [Acinetobacter baumannii](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=470) is 470 and its genetic code is 11.
