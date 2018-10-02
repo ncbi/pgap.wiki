@@ -34,3 +34,16 @@ The `input.yaml` file contains user parameters for the CWL pipeline. The file fo
 1. **taxid** the organism ID from NCBI's taxonomy database.
 1. **gc_assm_name** the name of genome.
 1. **completeness**: Either *complete* or *???*
+
+## genome.template
+
+The `genome.template` file is an [ASN.1 Text](https://www.ncbi.nlm.nih.gov/Structure/asn1.html) formatted file. It is almost, but not quite like JSON. It contains 3 main sections:
+
+1. Submit-block
+   1. Contact and their affiliation.
+   1. List of authors for citation.
+   1. date
+1. Seqdesc - source
+   1. A taxonomy description block with information from NCBI's taxonomy database.
+1. Seqdesc - molinfo
+   1. Information about the genomic molecule. 
