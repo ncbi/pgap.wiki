@@ -1,2 +1,2 @@
 # Table of Contents
-* [Home][home]
+* [Home](Home)
