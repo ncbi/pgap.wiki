@@ -1,8 +1,8 @@
 # Requirements
 
 To run the PGAP pipeline you will need Linux, Docker, CWL (Common
-Workflow Language), and about 30GB of supplemental data. We provide
-instructions here for running under the CWL reference implementation,
+Workflow Language), and about 30GB of supplemental data. We provide the
+instructions for running under the CWL reference implementation,
 cwltool.
 
 # Quick start
