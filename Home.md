@@ -12,7 +12,7 @@ other mobile elements.
 NCBI has developed an automatic prokaryotic genome annotation pipeline
 that combines ab initio gene prediction algorithms with homology based
 methods. The first version of NCBI Prokaryotic Genome Automatic
-Annotation Pipeline (PGAAP; see [Pubmed Article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5001611/) developed in 2005 has
+Annotation Pipeline (PGAAP; see [Pubmed Article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5001611/)) developed in 2005 has
 been replaced with an upgraded version that is capable of processing a
 larger data volume.
 
