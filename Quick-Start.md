@@ -1,3 +1,7 @@
+# A Simpler Version
+
+If you want an even quicker start, please see the [Standalone Container](Standalone-Container) page.
+
 # Requirements
 
 To run the PGAP pipeline you will need Linux, Docker, CWL (Common
@@ -5,7 +9,7 @@ Workflow Language), and about 30GB of supplemental data. We provide the
 instructions for running under the CWL reference implementation,
 cwltool.
 
-# Quick start
+# Quick Start
 
 These instructions assume that you have a python virtualenv, pip, and
 docker installed. We provide more details about how to install these
