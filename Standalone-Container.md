@@ -1,6 +1,6 @@
 # Motivation
 
-This version is designed for those want to get run the pipeline without having to do a lot of setup. 
+This version is designed for those want to get run the pipeline without having to do a lot of setup. Note that it can only run on a single instance and does not allow you to choose a different CWL Platform. If that is what you need, please see the [Installation](Installation) instructions.
 
 # Requirements
 
