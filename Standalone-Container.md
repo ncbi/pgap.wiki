@@ -4,19 +4,9 @@ This version is designed for those want to get run the pipeline without having t
 
 # Requirements
 
-## Docker
+If you can run docker containers and have access to ~100GB of disk space, then you should be able to run this version. To get started, download and run this script: [setup_pgap_standalone.sh](https://github.com/ncbi/pgap/raw/master/scripts/setup_pgap_standalone.sh)
 
-Detailed instructions are found on the docker website, [Docker Install](https://docs.docker.com/install/). Afterwards you should be able to successfully execute:
-
-```shell
-(cwl) $ docker run hello-world
-```
-
-# Scripts
-
-Download and run this script: [setup_pgap_standalone.sh](https://github.com/ncbi/pgap/raw/master/scripts/setup_pgap_standalone.sh)
-
-This will download the run script, the required supplemental data, and several test genomes to get started. Run the pipeline using the provided input.yaml file for one of the test genomes. 
+This will download the latest released [run_pgap_standalone.sh](https://github.com/ncbi/pgap/raw/master/scripts/run_pgap_standalone.sh) script, the required supplemental data, and several test genomes to get started. Run the pipeline using one of the input.yaml files provided for each of the test genomes. For example:
 
 ```shell
 $ wget https://github.com/ncbi/pgap/raw/master/scripts/setup_pgap_standalone.sh
