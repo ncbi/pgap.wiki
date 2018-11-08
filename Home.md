@@ -22,6 +22,7 @@ for the functional annotation of proteins.
 # Table of Contents
 
 * [Quick Start](Quick-Start)
+* [Standalone Container](Standalone-Container)
 * [Installation](Installation)
 * [Running your own genomes](Running-your-own-genomes)
 * [Output Files](Output-Files)
