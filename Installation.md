@@ -71,7 +71,7 @@ This message shows that your installation appears to be working correctly.
 
 # Retrieving the CWL code
 
-The CWL software is available from GitHub at https://github.com/ncbi/pgap. Download the source code package for the latest release, which is located at https://github.com/ncbi/pgap/releases, and extract the code.
+The CWL software is available from GitHub at https://github.com/ncbi/pgap. Download the source code package for the latest release, which is located at https://github.com/ncbi/pgap/releases, and extract the code. For example:
 
 ```shell
 (cwl) $ wget -qO- https://github.com/ncbi/pgap/archive/2018-09-18.build3190.tar.gz | tar xvz
