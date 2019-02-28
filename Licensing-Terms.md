@@ -1,4 +1,5 @@
-# NCBI PGAP CWL
+# Licensing Terms
+## NCBI PGAP CWL
 
 The NCBI PGAP CWL and other code authored by NCBI is a "United States
 Government Work" under the terms of the United States Copyright
@@ -18,18 +19,18 @@ particular purpose.
 
 Please cite NCBI in any work or product based on this material.
 
-# Third-party tools
+## Third-party tools and data
 
 The Docker image contains third-party tools distributed under the
 licensing terms of the respective license holders.
 
-## GeneMarkS
+### GeneMarkS
 
 GeneMarkS is distributed as part of PGAP with limited rights of use
 and redistribution from the Georgia Tech Research Corporation. See the
 [full text of the license](GeneMarkS_Software_License.txt).
 
-## TIGRFAMs
+### TIGRFAMs
 
 The original TIGRFAMs database was a research project of the J. Craig
 Venter Institute \(JCVI\) . TIGRFAMs, short for The Institute for

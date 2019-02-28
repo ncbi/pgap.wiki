@@ -1,10 +1,9 @@
 # Table of Contents
 * [Home](Home)
-* [Standalone Container](Standalone-Container)
 * [Quick Start](Quick-Start)
-* [Installation](Installation)
-* [Running Your Own Genomes](Running-your-own-genomes)
+* [Input Files](Input-Files)
 * [Output Files](Output-Files)
+* [Installation](Installation)
 * [References](References)
-* [Licensing](Licensing-Terms)
+* [Licensing Terms](Licensing-Terms)
 

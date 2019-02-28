@@ -1,98 +1,29 @@
-# Prerequisites
+# Installation
 
-Prerequisites include:
-- python
-- docker
-- python packages
-- wheel
-- setuptools
-- PyYAML
-- cwlref-runner
-- cwltool
+Note that the recommended method of using PGAP
+is provided in the [Quick Start](Quick-Start) section. This page is
+provided as a reference for those who wish to integrate this pipeline
+into their current CWL platform.
 
-You will need to install the prerequisites if they're not already installed on
-your system.
+## Required files
 
-e.g.,
+There are three items need to run the PGAP pipeline, all of which
+should be the same version. The following instructions uses
+`[version]` as a placeholder for the version string, which has the
+format `YYYY-MM-DD.build####`.
 
-The instructions that follow use pip and virtualenv, which are usually
-included with most python installations, so try:
+* Docker image
+  * The all inclusive PGAP docker image is based on pgap-utils. You should use pgap-utils for your custom installation.
+  * The latest version may be found on [dockerhub](https://hub.docker.com/r/ncbi/pgap-utils/tags)
+  * To install the image for most docker installations: `docker pull ncbi/pgap-utils:[version]`
+* Supplemental reference data
+  * Stored on AWS S3
+  * May be downloaded from [https://s3.amazonaws.com/pgap-data/input-[version].tgz](https://s3.amazonaws.com/pgap-data/input-[version].tgz)
+  * When extracted, will contain a single directory named `input-[version]` and an additional softlink to that directory called `input`.
+  * This directory should be given as the `supplemental_data` input parameter for the pipeline.
+* CWL code
+  * The CWL software is available from GitHub at [https://github.com/ncbi/pgap](https://github.com/ncbi/pgap). Download the source code package for the latest release, which is located at [https://github.com/ncbi/pgap/releases](https://github.com/ncbi/pgap/releases), and extract the code.
 
-```shell
-$ pip --version
-$ virtualenv --version
-```
-If pip is not installed see https://pip.pypa.io/en/stable/installing/ for installation instructions.
+## Running the pipeline on a test genome
 
-Virtualenv can be easily installed with pip:
-
-```shell
-$ pip install virtualenv
-```
-
-To create a virtualenv for your installation of CWL and PGAP:
-
-```shell
-$ virtualenv --python=python3 cwl
-```
-
-## Installing CWL
-
-```shell
-$ source cwl/bin/activate
-(cwl) $ pip install -U wheel setuptools
-(cwl) $ pip install -U cwltool[deps] PyYAML cwlref-runner
-```
-
-## Installing Docker
-
-Detailed instructions are found on the docker website, [Docker
-Install](https://docs.docker.com/install/). Please install the latest version
-of docker, it is usually newer than the one that comes with your distribution.
-Note that it requires root access to install, and the user who will be running
-the software will need to be in the docker group. The required docker
-containers and images will download automatically the first time the pipeline runs.
-Afterwards, they will be cached and subsequent runs will execute much faster.
-
-Make sure that you're running Docker and that you are part of the group that has
-docker permissions by running
-
-```shell
-(cwl) $ docker run hello-world
-```
-
-You should see a message that starts with:
-```
-
-Hello from Docker!
-This message shows that your installation appears to be working correctly.
-
-```
-
-# Retrieving the CWL code
-
-The CWL software is available from GitHub at https://github.com/ncbi/pgap. Download the source code package for the latest release, which is located at https://github.com/ncbi/pgap/releases, and extract the code. For example:
-
-```shell
-(cwl) $ wget -qO- https://github.com/ncbi/pgap/archive/2018-11-07.build3190.tar.gz | tar xvz
-```
-
-# Download the Supplemental Data
-
-The supplemental data is stored on S3. It is versioned, and must match
-the CWL and Docker versions. A handy script to download the matching
-version is provided in the CWL source tree. This will download and
-extract the data to the input subdirectory.
-
-```shell
-(cwl) $ ./scripts/fetch_supplemental_data.sh
-```
-
-# Running the pipeline on a test genome
-
-The input.yaml file provides most of the required input parameters for the data in the input subdirectory. The other parameters are specific to the genome being annotated, and must be provided by the user. An example MG37 genome is provided with the CWL source. To execute the example:
-
-```shell
-(cwl) $ cat input.yaml MG37/input.yaml > mg37_input.yaml
-(cwl) $ ./wf_pgap_simple.cwl mg37_input.yaml
-```
+Example genomes and input files may be found in [our test genome archive](https://s3.amazonaws.com/pgap-data/test_genomes.tgz). See [Input Files](Input-Files) section to prepare your own genomes.

@@ -1,29 +1,38 @@
-# A Simpler Version
+# PGAP in a single container
 
-If you want an even quicker start, please see the [Standalone Container](Standalone-Container) page.
+To run this pipeline using your own genomes, you will need three input files.
 
-# Requirements
+1. A fasta file.
+1. A YAML file containing metadata (usually called submol.yaml).
+1. A YAML file the describes the pipeline inputs, including the above two files.
 
-To run the PGAP pipeline you will need Linux, Docker, CWL (Common
-Workflow Language), and about 30GB of supplemental data. We provide the
-instructions for running under the CWL reference implementation,
-cwltool.
+Instructions for preparing your data are in the [Input Files](Input-Files) section.
 
-# Quick Start
+## Requirements
 
-These instructions assume that you have a python virtualenv, pip, and
-docker installed. We provide more details about how to install these
-prerequisites in the [installation guide](Installation).
+To run the PGAP pipeline you will need to be able to run Docker, and about 100GB
+of storage for the supplemental data.
 
+## Quick Start
+
+Download the file using either
 ```shell
-~$ python3 -m venv cwl
-~$ source cwl/bin/activate
-(cwl) ~$ pip install -U pip
-(cwl) ~$ pip install -U wheel setuptools
-(cwl) ~$ pip install -U cwltool[deps] PyYAML cwlref-runner
-(cwl) ~$ wget -qO- https://github.com/ncbi/pgap/archive/2018-09-18.build3030-beta.tar.gz | tar xvz
-(cwl) ~$ cd pgap-2018-09-18.build3030-beta
-(cwl) ~/pgap-2018-09-18.build3030-beta$ ./scripts/fetch_supplemental_data.sh
-(cwl) ~/pgap-2018-09-18.build3030-beta$ cat input.yaml MG37/input.yaml > mg37_input.yaml
-(cwl) ~/pgap-2018-09-18.build3030-beta$ ./wf_pgap_simple.cwl mg37_input.yaml
+$ curl -OL https://github.com/ncbi/pgap/raw/master/scripts/pgap.py
 ```
+or
+```shell
+$ wget https://github.com/ncbi/pgap/raw/master/scripts/pgap.py
+```
+depending upon which utility your system has installed. If one does
+not work, try the other.
+
+Then try running the pipeline on the Mycoplasma genitalium genome provided with the installation:
+```shell
+$ chmod +x pgap.py
+$ ./pgap.py --update # required files are downloaded and extracted
+$ ./pgap.py test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
+```
+
+Or run PGAP on your own data. Instructions for preparing your data are in the [Input Files](Input-Files) section.
+
+**Note that the pipeline outputs, while conforming to PGAP standards, are not suitable for submission to GenBank (we are working on this part!).**
