@@ -1,5 +1,3 @@
-# Installation
-
 Note that the recommended method of using PGAP
 is provided in the [Quick Start](Quick-Start) section. This page is
 provided as a reference for those who wish to integrate this pipeline

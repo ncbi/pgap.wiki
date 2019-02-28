@@ -1,4 +1,3 @@
-# Licensing Terms
 ## NCBI PGAP CWL
 
 The NCBI PGAP CWL and other code authored by NCBI is a "United States

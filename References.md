@@ -1,4 +1,3 @@
-# References
 ## NCBI
 
 [NCBI prokaryotic genome annotation pipeline.](https://www.ncbi.nlm.nih.gov/pubmed/27342282)\

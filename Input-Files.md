@@ -1,4 +1,3 @@
-# Input Files
 To annotate a genome with PGAP using the instructions in [Quick Start](Quick-Start), two types of input files are necessary: 
 
 ## Genome assembly sequence file

@@ -1,4 +1,3 @@
-# Output files
 Here are the expected output files for a successful annotation. **Note that these outputs are not suitable for submission to GenBank (we are working on this part!)**.
 - **annot.fna:** Genomic sequence(s) in FASTA format, as provided on input
 - **annot.faa:** Protein products annotated on the genome in FASTA format. The FASTA definition line is formatted as a type general identifier (gnl|extdb|<locus_tag>) plus the product name. You can provide the locus tag prefix of your choice in the input metadata YAML file (see [Input Files](Input-Files))
