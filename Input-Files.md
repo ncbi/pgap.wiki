@@ -24,7 +24,7 @@ All fields are required.
 * **report_usage** - Set to true if you wish to notify NCBI that you use the pipeline. The information collected is the start time, stop time and the IP address of the host. It helps us measure the usage and impact of our products and decide how to allocate resources.  
 * **supplemental_data** - Path to the binaries and reference datasets needed to run the pipeline  
 * **fasta** - Path to the genome assembly fasta file (see above, [Genome assembly sequence file](#Genome-assembly-sequence-file))   
-* **taxid** - NCBI taxonomy ID for the sequenced organism (see [Taxonomy information](#taxid) for how to find the taxid) 
+* **taxid** - NCBI taxonomy ID for the sequenced organism (see [Taxonomy information](#Taxonomy-information) for how to find the taxid) 
 * **gc_assm_name** - Name of your choice for the assembly  
 * **submol** - Path to the file specifying the origin of the genome assembly (see below)  
 
@@ -50,7 +50,7 @@ Some of this information is optional.
 
   * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear] after the SeqID and a space. If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
   * **organism**  
-**taxon** - NCBI taxonomy ID for the sequenced organism (see [Taxonomy information](#taxid) for how to find the taxid)  
+**taxon** - NCBI taxonomy ID for the sequenced organism (see [Taxonomy information](#Taxonomy-information) for how to find the taxid)  
 **strain** - optional. Strain of the sequenced organism
   * **contact info** - The main contact for this genome assembly  
     **last_name** - Last name  
@@ -111,10 +111,9 @@ publications:
 
 **The files produced by this release of PGAP may not adhere to INSDC standards and should not be submitted to GenBank. We are working on improvements to make the annotated assemblies submittable!** 
 
-## Tips
-[Taxonomy information](#taxid)
+## Taxonomy information
 
-How to find the taxid and the genetic code for your organism of interest in NCBI taxonomy?
+How to find the taxid for your organism of interest in NCBI taxonomy?
 
 1. Go to [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)
 1. Enter the organism name in the search box and press Search

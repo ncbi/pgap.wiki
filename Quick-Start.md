@@ -33,4 +33,4 @@ Files](Input-Files) section.
 1. A YAML file containing metadata (usually called submol.yaml).
 1. A YAML file the describes the pipeline inputs, including the above two files.
 
-**Note that the pipeline outputs, while conforming to PGAP standards, are not suitable for submission to GenBank (we are working on this part!).**
+**Note that the pipeline outputs, while conforming to PGAP standards, are not suitable for submission to GenBank yet (we are working on this part!).**
