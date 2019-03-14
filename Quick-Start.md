@@ -20,7 +20,7 @@ Then try running the pipeline on the Mycoplasma genitalium genome provided with 
 ```shell
 $ chmod +x pgap.py
 $ ./pgap.py --update # required files are downloaded and extracted
-$ ./pgap.py test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
+$ ./pgap.py -r test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
 ```
 
 ## Bring Your Own Data
