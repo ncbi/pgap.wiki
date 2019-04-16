@@ -7,11 +7,10 @@ of storage for the supplemental data.
 
 Download the file using either
 ```shell
-$ curl -OL https://github.com/ncbi/pgap/raw/master/scripts/pgap.py
-```
+$ curl -OL https://github.com/ncbi/pgap/releases/download/2019-02-11.build3477/pgap.py```
 or
 ```shell
-$ wget https://github.com/ncbi/pgap/raw/master/scripts/pgap.py
+$ wget https://github.com/ncbi/pgap/releases/download/2019-02-11.build3477/pgap.py
 ```
 depending upon which utility your system has installed. If one does
 not work, try the other.
