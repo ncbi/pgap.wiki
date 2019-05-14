@@ -41,10 +41,6 @@ To get a complete list of options, use the `-h` flag. However, here are some not
 
 | Command | Description |
 | ------- | ----------- |
-| `-l, --list` | List available versions.
-| `-u, --update` | Update to the latest PGAP version, including reference data. |
-| `-r, --report-usage-true` | Set the report_usage flag in the YAML to true. |
-| `-n, --report-usage-false` | Set the report_usage flag in the YAML to false. |
+| `-r, --report-usage-true` | Report to NCBI whenever the pipeline is run. |
+| `-n, --report-usage-false` | Do not report to NCBI. |
 | `-o path, --output path` | Output directory to be created, which may include a full path. |
-| `-q, --quiet` | Quiet mode, for scripts. |
-| `-d, --debug` | Debug mode, useful for creating info that may be sent to the developers. |
