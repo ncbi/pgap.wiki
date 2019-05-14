@@ -3,6 +3,7 @@ To annotate a genome with PGAP using the instructions in [Quick Start](Quick-Sta
 ## Genome assembly sequence file
 The sequences constituting the genome assembly should be provided in a fasta file. 
   * Each sequence in the file must have a definition line beginning with '>' and a unique identifier (SeqID), eg *>contig001* or *>contig002*.  
+  * The genome assembly size (measured as the count of bases in the input fasta sequences ignoring Ns) must be within [the reasonable range expected for the organism](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz). If the size range is not known for the genus species, the minimum and maximum size allowed are 15 Kb and 100 Mb respectively.
 
 The SeqIDs must:
   1. Be less than 50 characters long
@@ -22,26 +23,18 @@ Provides the necessary information for running the pipeline.
 All fields are required.
 
 * **report_usage** - Set to true if you wish to notify NCBI that you use the pipeline. The information collected is the start time, stop time and the IP address of the host. It helps us measure the usage and impact of our products and decide how to allocate resources.  
-* **supplemental_data** - Path to the binaries and reference datasets needed to run the pipeline  
 * **fasta** - Path to the genome assembly fasta file (see above, [Genome assembly sequence file](#Genome-assembly-sequence-file))   
-* **taxid** - NCBI taxonomy ID for the sequenced organism (see [Taxonomy information](#Taxonomy-information) for how to find the taxid) 
-* **gc_assm_name** - Name of your choice for the assembly  
 * **submol** - Path to the file specifying the origin of the genome assembly (see below)  
 
 Example
 ```
+report_usage: true 
 fasta: 
     class: File
     location: Ecoli1_genomic.fna
-gc_assm_name: E_coli1
-taxid: 562
 submol:
   class: File
   location: E_coli1.yaml
-supplemental_data: 
-  class: Directory
-  location: input/
-report_usage: true  
 ```
 
 ### Metadata YAML file (submol)
@@ -50,7 +43,7 @@ Some of this information is optional.
 
   * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear] after the SeqID and a space. If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
   * **organism**  
-**taxon** - NCBI taxonomy ID for the sequenced organism (see [Taxonomy information](#Taxonomy-information) for how to find the taxid)  
+**genus_species** - binomial species name registered in NCBI Taxonomy database for the sequenced organism (see [Taxonomy information](#Taxonomy-information) for how to find if the name is valid)  
 **strain** - optional. Strain of the sequenced organism
   * **contact info** - The main contact for this genome assembly  
     **last_name** - Last name  
@@ -60,8 +53,10 @@ Some of this information is optional.
     **organization** - Organization or consortium submitting the genome assembly  
     **department** - Department or division submitting the genome assembly  
     **phone** - optional. Phone number  
+    **fax** - optional. Fax number   
     **street** - Street address  
-    **city** - City  
+    **city** - City   
+    **state** - State or region   
     **postal_code**: Postal code  
     **country** - Country  
   * **authors** - Author(s) of the genome assembly. Authors can be different from the contact.   
@@ -71,13 +66,14 @@ Some of this information is optional.
   * **bioproject** - optional. BioProject ID (PRJXX) for the project, if available 
   * **biosample** - optional. BioSample ID (SAMXXX) for the sequenced sample, if available    
   * **locus_tag_prefix** - optional. One to 9-letter prefix to use for naming genes on this genome assembly. If an official locus tag prefix was already reserved from an INSDC organization (GenBank, ENA or DDBJ) for the given BioSample and BioProject pair, provide here. Otherwise, provide a string of your choice. If no value provided, the prefix 'pgaptmp' will be used. 
-  * **publication** - optional. Pubmed ID describing the genome assembly
+  * **publications** - optional. Publication describing the genome assembly   
+    **pmid** - PubMed ID for the publication
 
 Example:
 ```
-topology: circular
+topology: 'circular'
 organism:
-    taxon: 562
+    genus_species: 'Escherichia coli'
     strain: 'my_strain'
 contact_info:
     last_name: 'Doe'
@@ -109,18 +105,12 @@ publications:
         pmid: 29112715
 ```
 
-**The files produced by this release of PGAP may not adhere to INSDC standards and should not be submitted to GenBank. We are working on improvements to make the annotated assemblies submittable!** 
-
 ## Taxonomy information
 
-How to find the taxid for your organism of interest in NCBI taxonomy?
+How to find if your organism of interest is registered in NCBI taxonomy?
 
 1. Go to [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)
 1. Enter the organism name in the search box and press Search
 1. Click on the result
-1. Click on the species name (top link)
-1. On the resulting page:
-   1. The Taxonomy ID is the taxid required in the generic and metadata YAML files.
-   1. For example, the taxid for [Acinetobacter baumannii](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=470) is 470.
-
+1. Verify that the rank is 'species'
 

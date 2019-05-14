@@ -23,8 +23,6 @@ This repository provides a stand-alone version of PGAP. It can run on your machi
 
 Provide some basic information and the fasta files for your genome of interest, and voila! PGAP will produce an annotation, conforming to what the pipeline internal to NCBI would generate. 
 
-**Note that this is a work in progress. The most recent version of the software does not yet produce submission-ready files for GenBank.**
-
 # Table of Contents
 * [Quick Start](Quick-Start)
 * [Input Files](Input-Files)
