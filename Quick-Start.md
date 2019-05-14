@@ -1,7 +1,7 @@
 ## Requirements
 
 To run the PGAP pipeline you will need to be able to run Docker, and about 100GB
-of storage for the supplemental data.
+of storage for the supplemental data, and Python, version 3.5 or higher.
 
 ## Quick Start
 
@@ -11,7 +11,7 @@ $ curl -OL https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
 ```
 or
 ```shell
-$ wget https://github.com/ncbi/pgap/raw/master/scripts/pgap.py
+$ wget https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
 ```
 depending upon which utility your system has installed. If one does
 not work, try the other.
