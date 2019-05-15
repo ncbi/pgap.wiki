@@ -33,7 +33,7 @@ Files](Input-Files) section.
 
 1. A fasta file.
 1. A YAML file containing metadata (usually called `submol.yaml`).
-1. A YAML file the describes the pipeline inputs, including the above two files.
+1. A YAML file that describes the pipeline inputs, including the above two files.
 
 ## Useful options
 
