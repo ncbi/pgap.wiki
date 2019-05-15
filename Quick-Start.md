@@ -1,7 +1,6 @@
 ## Requirements
 
-To run the PGAP pipeline you will need to be able to run Docker, and about 100GB
-of storage for the supplemental data, and Python, version 3.5 or higher.
+To run the PGAP pipeline you will need Python (version 3.5 or higher), the ability to run Docker, and about 100GB of storage for the supplemental data and working space.
 
 ## Quick Start
 
@@ -23,7 +22,7 @@ $ ./pgap.py --update # required files are downloaded and extracted
 $ ./pgap.py -r -o mg37_results test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
 ```
 
-Output will be located in the `mg37_resuts` subdirectory.
+Output will be located in the `mg37_results` subdirectory as specified by the `-o` flag. If that directory exists, then a new directory will be created, with a version number appended.
 
 ## Bring Your Own Data
 
