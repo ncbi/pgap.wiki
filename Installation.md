@@ -16,7 +16,7 @@ format `YYYY-MM-DD.build####`.
   * To install the image for most docker installations: `docker pull ncbi/pgap-utils:[version]`
 * Supplemental reference data
   * Stored on AWS S3
-  * May be downloaded from [https://s3.amazonaws.com/pgap-data/input-[version].tgz](https://s3.amazonaws.com/pgap-data/input-[version].tgz)
+  * May be downloaded from [https://s3.amazonaws.com/pgap/input-[version].tgz](https://s3.amazonaws.com/pgap-data/input-[version].tgz)
   * When extracted, will contain a single directory named `input-[version]` and an additional softlink to that directory called `input`.
   * This directory should be given as the `supplemental_data` input parameter for the pipeline.
 * CWL code
