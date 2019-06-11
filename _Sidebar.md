@@ -4,6 +4,7 @@
 * [Input Files](Input-Files)
 * [Output Files](Output-Files)
 * [Installation](Installation)
+* [FAQs](FAQ)
 * [References](References)
 * [Licensing Terms](Licensing-Terms)
 

@@ -28,5 +28,6 @@ Provide some basic information and the fasta files for your genome of interest, 
 * [Input Files](Input-Files)
 * [Output Files](Output-Files)
 * [Installation](Installation)
+* [FAQs](FAQ)
 * [References](References)
 * [Licensing Terms](Licensing-Terms)
