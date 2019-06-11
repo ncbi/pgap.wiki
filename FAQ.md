@@ -1,12 +1,12 @@
-**Does Docker need to be installed on my machine**
+**Does Docker need to be installed on my machine?**
 
   Yes
 
-**Do I need to be able to execute in Docker**
+**Do I need to be able to execute in Docker?**
 
   Yes
 
-**My run does not finish, produces no logs or message in terminal, yet the pipeline still seem to be running.**
+**Why does my run occasionally not finish, producing no logs or message in terminal, and yet the pipeline still seem to be running?**
 
   You are most likely running the pipeline on a remote machine over ssh, and the connection has been interrupted. Use the nohup utility, or a terminal multiplexer, such as tmux or screen when working on a remote machine, to allow pgap.py to continue in case the ssh connection is interrupted.
 
@@ -18,6 +18,6 @@
 
   Yes - currently several programs require network access. We are working on lifting this requirement
 
-**Can I run PGAP on a metagenomic sample**
+**Can I run PGAP on a metagenomic sample?**
 
   No. PGAP runs on a single genome at a time. It uses the species provided on input by the user to determine sets of proteins to align to the genome for gene prediction. The user is therefore required to associate a species-level organism name with the input FASTA.
