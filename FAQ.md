@@ -25,3 +25,12 @@ $ docker run hello-world
 **Can I run PGAP on a metagenomic sample?**
 
 > No. PGAP runs on a single genome at a time. It uses the species provided on input by the user to determine sets of proteins to align to the genome for gene prediction. The user is therefore required to associate a species-level organism name with the input FASTA.
+
+**What information is reported to NCBI when I turn on the report usage flag (`-r` or `--report-usage-true`)?**
+
+For each run of the pipeline, two reports will be generated. One at the beginning, and one at the end. We collect:
+
+1. Date and time.
+2. A randomly generated UUID for each run.
+3. IP address.
+4. Pipeline version.
