@@ -27,7 +27,7 @@ licensing terms of the respective license holders.
 
 GeneMarkS is distributed as part of PGAP with limited rights of use
 and redistribution from the Georgia Tech Research Corporation. See the
-[full text of the license](GeneMarkS_Software_License.txt).
+[full text of the license](https://github.com/ncbi/pgap/blob/master/GeneMarkS_Software_License.txt).
 
 ### TIGRFAMs
 
