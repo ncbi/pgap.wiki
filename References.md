@@ -14,10 +14,6 @@ Nucleic Acids Res. 2018 Jan 4;46(D1):D851-D860.
 Lomsadze A, Gemayel K, Tang S, Borodovsky M.\
 Genome Research. 2018; 28(7):1079-1089.
 
-[GeneMarkS: a self-training method for prediction of gene starts in microbial genomes. Implications for finding sequence motifs in regulatory regions.](https://www.ncbi.nlm.nih.gov/pubmed/11410670)\
-Besemer J, Lomsadze A, Borodovsky M.\
-Nucleic Acids Research. 2001;29(12):2607-2618.
-
 ## TIGRFAMs
 
 [TIGRFAMs: a protein family resource for the functional identification of proteins.](https://www.ncbi.nlm.nih.gov/pubmed/11125044)\
