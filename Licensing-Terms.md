@@ -23,9 +23,9 @@ Please cite NCBI in any work or product based on this material.
 The Docker image contains third-party tools distributed under the
 licensing terms of the respective license holders.
 
-### GeneMarkS
+### GeneMarkS-2+
 
-GeneMarkS is distributed as part of PGAP with limited rights of use
+GeneMarkS-2+ is distributed as part of PGAP with limited rights of use
 and redistribution from the Georgia Tech Research Corporation. See the
 [full text of the license](https://github.com/ncbi/pgap/blob/master/GeneMarkS_Software_License.txt).
 
