@@ -62,7 +62,9 @@ Some of this information is optional.
   * **authors** - Author(s) of the genome assembly. Authors can be different from the contact.   
     **last_name** - Last name  
     **first_name** - First name  
-    **middle_initial** - optional. First letter of middle name.        
+    **middle_initial** - optional. First letter of middle name.  
+  * **consortium** - optional. Name of the project that generated the genome assembly  
+  * **comment** - optional. Free text comment about the genome assembly. Appears in the COMMENT section of each GenBank sequence record. 
   * **bioproject** - optional. BioProject ID (PRJXX) for the project, if available 
   * **biosample** - optional. BioSample ID (SAMXXX) for the sequenced sample, if available    
   * **locus_tag_prefix** - optional. One to 9-letter prefix to use for naming genes on this genome assembly. If an official locus tag prefix was already reserved from an INSDC organization (GenBank, ENA or DDBJ) for the given BioSample and BioProject pair, provide here. Otherwise, provide a string of your choice. If no value provided, the prefix 'pgaptmp' will be used. 
@@ -97,6 +99,7 @@ authors:
     - author:  
         last_name: 'Doe'    
         first_name: 'John'
+consortium: 'E. coli genome group'
 bioproject: 'PRJ9999999'
 biosample: 'SAMN99999999'      
 locus_tag_prefix: 'pgaptmp'
