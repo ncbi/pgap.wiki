@@ -40,6 +40,7 @@ To get a complete list of options, use the `-h` flag. However, here are some not
 
 | Command | Description |
 | ------- | ----------- |
-| `-r, --report-usage-true` | Report to NCBI whenever the pipeline is run. |
+| `-r, --report-usage-true`  | Report to NCBI whenever the pipeline is run. |
 | `-n, --report-usage-false` | Do not report to NCBI. |
-| `-o path, --output path` | Output directory to be created, which may include a full path. |
+| `-o path, --output path`   | Output directory to be created, which may include a full path. |
+| `--ignore-all-errors`      | Ignore errors from quality control analysis, in order to obtain a draft annotation. |
