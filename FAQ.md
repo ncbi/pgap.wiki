@@ -30,6 +30,10 @@ $ docker run hello-world
 
 > No. PGAP runs on a single genome at a time. It uses the species provided on input by the user to determine sets of proteins to align to the genome for gene prediction. The user is therefore required to associate a species-level organism name with the input FASTA.
 
+**What if PGAP fails in the validation of the input FASTA?**
+
+> PGAP validates input FASTA files and fails by default if a genome contains vector or adaptor contamination, or is smaller or larger than expected for the species. For species for which no [size range](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz) is defined, the minimum and maximum size allowed for the input genome are 15 Kb and 100 Mb respectively. You can choose to ignore the validation errors by setting the flag `--ignore-all-errors` in [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). Keep in mind that the annotation obtained with the `--ignore-all-errors` flag may not comply with GenBank's standards of quality. 
+
 **What information is reported to NCBI when I turn on the report usage flag (`-r` or `--report-usage-true`)?**
 
 > For each run of the pipeline, two reports will be generated. One at the beginning, and one at the end. We collect:
