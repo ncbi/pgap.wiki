@@ -68,6 +68,8 @@ Some of this information is optional.
   * **bioproject** - optional. BioProject ID (PRJXX) for the project, if available 
   * **biosample** - optional. BioSample ID (SAMXXX) for the sequenced sample, if available    
   * **locus_tag_prefix** - optional. One to 9-letter prefix to use for naming genes on this genome assembly. If an official locus tag prefix was already reserved from an INSDC organization (GenBank, ENA or DDBJ) for the given BioSample and BioProject pair, provide here. Otherwise, provide a string of your choice. If no value provided, the prefix 'pgaptmp' will be used. 
+  * **sra** - optional. Sequence reads used to build the assembly   
+    **accession** - Sequence Read Archive (SRA) accession for the run (with SRR, ERR or DRR prefix)   
   * **publications** - optional. Publication describing the genome assembly   
     **pmid** - PubMed ID for the publication
 
@@ -103,6 +105,9 @@ consortium: 'E. coli genome group'
 bioproject: 'PRJ9999999'
 biosample: 'SAMN99999999'      
 locus_tag_prefix: 'pgaptmp'
+sra:
+    - accession: 'SRR9999999'
+    - accession: 'ERR9999999'
 publications:
     - publication:
         pmid: 29112715
