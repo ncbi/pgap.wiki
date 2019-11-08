@@ -31,3 +31,27 @@ Nucleic Acids Res. 2007 Jan;35(Database issue):D260-4. Epub 2006 Dec 6.
 [TIGRFAMs and Genome Properties in 2013.](https://www.ncbi.nlm.nih.gov/pubmed/23197656)\
 Haft DH, Selengut JD, Richter RA, Harkins D, Basu MK, Beck E.\
 Nucleic Acids Res. 2013 Jan;41(Database issue):D387-95. doi: 10.1093/nar/gks1234. Epub 2012 Nov 28.
+
+## RFAMs
+
+[Rfam 12.0: updates to the RNA families database](https://www.ncbi.nlm.nih.gov/pubmed/25392425)\
+Nawrocki EP, Burge SW, Bateman A, Daub J, Eberhardt RY, Eddy SR, Floden EW, Gardner PP, Jones TA, Tate J, Finn RD.\
+Nucleic Acids Res. 2015 Jan;43(Database issue):D130-7. doi: 10.1093/nar/gku1063. Epub 2014 Nov 11.
+
+## PILERCR
+
+[PILER-CR: fast and accurate identification of CRISPR repeats](https://www.ncbi.nlm.nih.gov/pubmed/17239253)\
+Edgar RC.\
+BMC Bioinformatics. 2007 Jan 20;8:18.
+
+## CRSIPER Recognition Tool (CRT)
+
+[CRISPR recognition tool (CRT): a tool for automatic detection of clustered regularly interspaced palindromic repeats](https://www.ncbi.nlm.nih.gov/pubmed/17577412)\
+Bland C, Ramsey TL, Sabree F, Lowe M, Brown K, Kyrpides NC, Hugenholtz P.\
+BMC Bioinformatics. 2007 Jun 18;8:209.
+
+## tRNAscan-SE
+
+[tRNAscan-SE: Searching for tRNA Genes in Genomic Sequences](https://www.ncbi.nlm.nih.gov/pubmed/31020551)\
+Chan PP, Lowe TM.\
+Methods Mol Biol. 2019;1962:1-14. doi: 10.1007/978-1-4939-9173-0_1
