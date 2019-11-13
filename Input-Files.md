@@ -48,7 +48,6 @@ Some of this information is optional.
   * **contact info** - The main contact for this genome assembly  
     **last_name** - Last name  
     **first_name** - First name  
-    **middle_initial** - optional. First letter of middle name  
     **email** - Email address  
     **organization** - Organization or consortium submitting the genome assembly  
     **department** - Department or division submitting the genome assembly  
@@ -82,7 +81,6 @@ organism:
 contact_info:
     last_name: 'Doe'
     first_name: 'Jane'
-    middle_initial: 'A'
     email: 'jane_doe@gmail.com'
     organization: 'NIH'
     department: 'NCBI'
