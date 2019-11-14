@@ -38,13 +38,13 @@ Nucleic Acids Res. 2013 Jan;41(Database issue):D387-95. doi: 10.1093/nar/gks1234
 Nawrocki EP, Burge SW, Bateman A, Daub J, Eberhardt RY, Eddy SR, Floden EW, Gardner PP, Jones TA, Tate J, Finn RD.\
 Nucleic Acids Res. 2015 Jan;43(Database issue):D130-7. doi: 10.1093/nar/gku1063. Epub 2014 Nov 11.
 
-## PILERCR
+## PILER-CR
 
 [PILER-CR: fast and accurate identification of CRISPR repeats](https://www.ncbi.nlm.nih.gov/pubmed/17239253)\
 Edgar RC.\
 BMC Bioinformatics. 2007 Jan 20;8:18.
 
-## CRSIPER Recognition Tool (CRT)
+## CRISPR Recognition Tool (CRT)
 
 [CRISPR recognition tool (CRT): a tool for automatic detection of clustered regularly interspaced palindromic repeats](https://www.ncbi.nlm.nih.gov/pubmed/17577412)\
 Bland C, Ramsey TL, Sabree F, Lowe M, Brown K, Kyrpides NC, Hugenholtz P.\
