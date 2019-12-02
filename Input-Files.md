@@ -41,6 +41,8 @@ submol:
 *submol* in the generic YAML file described above points to a another file in the same directory, the metadata file. This metadata file provides the information to include in the output of PGAP. 
 Some of this information is optional.
 
+Currently the metadata in the submol.yaml file only supports the **7-bit ASCII subset of Unicode**. We are working on supporting the full UTF-8 character set.
+
   * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear] after the SeqID and a space. If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
   * **organism**  
 **genus_species** - binomial species name registered in NCBI Taxonomy database for the sequenced organism (see [Taxonomy information](#Taxonomy-information) for how to find out if the name is valid)  
