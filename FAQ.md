@@ -4,7 +4,7 @@
 
 **Do I need to be able to execute in Docker?**
 
-> Yes. Please ensure you can successfully execute the following command to test your configuration:
+> Yes. If it is not already installed, follow the appropriate instructions at https://docs.docker.com/install/ for your distribution. Once it is installed, please ensure you can successfully execute the following command to test your configuration:
 
 ```shell
 $ docker run hello-world 
