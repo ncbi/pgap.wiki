@@ -1,6 +1,6 @@
 ## Requirements
 
-To run the PGAP pipeline you will need Python (version 3.5 or higher), the ability to run Docker, and about 100GB of storage for the supplemental data and working space.
+To run the PGAP pipeline you will need Python (version 3.5 or higher), the ability to run Docker (see https://docs.docker.com/install/ if it is not already installed), and about 100GB of storage for the supplemental data and working space.
 
 ## Quick Start
 
