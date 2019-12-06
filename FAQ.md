@@ -16,7 +16,7 @@ $ docker run hello-world
 
 **What are the runtime resource requirements?**
 
-> The amount varies based upon the size and complexity of the input genome. Typically we run on instances using 8 CPUs and 32GB of memory to be safe. However you can get away with much less than that for smaller genomes. You may have to decrease the number of CPUs to fit your available memory. Around 8GB per CPU is recommended.
+> The amount varies based upon the size and complexity of the input genome. Typically we run on instances using 8 CPUs and 32GB of memory to be safe. However you can get away with only 8GB for smaller genomes. You may have to decrease the number of CPUs to fit your available memory. Around 4GB per CPU is recommended.
 
 **Can I run under MacOS or Windows?**
 
