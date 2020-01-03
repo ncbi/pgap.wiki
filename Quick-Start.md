@@ -1,6 +1,12 @@
+This guide is intended to quickly get you up and running on with PGAP. If you have any questions please read the [FAQs](../FAQ) or look over the rest of the [documentation](..). If all else fails submit questions to the [Issues](https://github.com/ncbi/pgap/issues) queue.
+
 ## Requirements
 
-To run the PGAP pipeline you will need Python (version 3.5 or higher), the ability to run Docker (see https://docs.docker.com/install/ if it is not already installed), and about 100GB of storage for the supplemental data and working space.
+To run the PGAP pipeline you will need:
+* Python (version 3.5 or higher), 
+* the ability to run Docker (see https://docs.docker.com/install/ if it is not already installed),
+* about 100GB of storage for the supplemental data and working space,
+* and 2GB-4GB of memory available per CPU used by your container.
 
 ## Quick Start
 
