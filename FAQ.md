@@ -16,11 +16,11 @@ $ docker run hello-world
 
 **What are the runtime resource requirements?**
 
-> The amount varies based upon the size and complexity of the input genome. Typically we run on instances using 8 CPUs and 32GB of memory to be safe. However you can get away with only 8GB for smaller genomes. You may have to decrease the number of CPUs to fit your available memory. Around 4GB per CPU is recommended.
+> The amount varies based upon the size and complexity of the input genome. Typically we run on instances using 8 CPUs and 32GB of memory to be safe. However you can get away with only 8GB for smaller genomes. You may have to decrease the number of CPUs to fit your available memory. Around 2GB-4GB per CPU is recommended.
 
 **Can I run under MacOS or Windows?**
 
-> Although Linux is our primary development platform, we do support running under other operating systems using [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). You will still need Python 3.5 or greater, and Docker. Ensure that Docker is running with Linux support enabled. See this [blog post](https://blog.docker.com/2016/03/docker-for-mac-windows-beta/) for more information. Note that for both Windows and OSX you might need to increase the default amount of memory available to the Docker containers.
+> Although Linux is our primary development platform, we do support running under other operating systems using [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). You will still need Python 3.5 or greater, and Docker. Ensure that Docker is running with Linux support enabled. See this [blog post](https://blog.docker.com/2016/03/docker-for-mac-windows-beta/) for more information. Note that for both Windows and OSX you might need to increase the default amount of memory available to the Docker containers. Please see the runtime resource requirements above.
 
 **Do I need network access?**
 
