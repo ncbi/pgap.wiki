@@ -1,4 +1,4 @@
-This guide is intended to quickly get you up and running with PGAP. If you have any questions please read the [FAQs](https://github.com/ncbi/pgap/wiki/FAQ) or look over the rest of the [documentation](https://github.com/ncbi/pgap/wiki). If all else fails submit questions to the [Issues](https://github.com/ncbi/pgap/issues) queue.
+This guide is intended to quickly get you up and running with PGAP. If you have any questions please read the [FAQs](https://github.com/ncbi/pgap/wiki/FAQ), watch [this webinar](https://www.youtube.com/watch?v=pNn_-_46lpI) or look over the rest of the [documentation](https://github.com/ncbi/pgap/wiki). If all else fails submit questions to the [Issues](https://github.com/ncbi/pgap/issues) queue.
 
 ## Requirements
 
