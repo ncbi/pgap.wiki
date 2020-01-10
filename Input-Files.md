@@ -68,7 +68,7 @@ Currently the metadata in the submol.yaml file only supports the **7-bit ASCII s
   * **comment** - optional. Free text comment about the genome assembly. Appears in the COMMENT section of each GenBank sequence record. 
   * **bioproject** - optional. BioProject ID (PRJXX) for the project, if available 
   * **biosample** - optional. BioSample ID (SAMXXX) for the sequenced sample, if available    
-  * **locus_tag_prefix** - optional. One to 9-letter prefix to use for naming genes on this genome assembly. If an official locus tag prefix was already reserved from an INSDC organization (GenBank, ENA or DDBJ) for the given BioSample and BioProject pair, provide here. Otherwise, provide a string of your choice. If no value provided, the prefix 'pgaptmp' will be used. 
+  * **locus_tag_prefix** - optional. One to 9-letter prefix to use for naming genes on this genome assembly. If an official locus tag prefix was already reserved from an INSDC organization (GenBank, ENA or DDBJ) for the given BioSample and BioProject pair, provide here. Otherwise, provide a string of your choice. If no value is provided, the prefix 'pgaptmp' will be used. See more details in this [Note about locus tags](#Note-about-locus-tags).
   * **sra** - optional. Sequence reads used to build the assembly   
     **accession** - Sequence Read Archive (SRA) accession for the run (with SRR, ERR or DRR prefix)   
   * **publications** - optional. Publication describing the genome assembly   
@@ -122,3 +122,7 @@ How to find if your organism of interest is registered in NCBI taxonomy?
 1. Click on the result
 1. Verify that the rank is 'species'
 
+## Note about locus tags
+ * You can run PGAP with the locus tag prefix (LTP) of your choice, whether or not you plan to submit the annotated genome to GenBank.
+ * If you plan to submit to GenBank and if you wish to have the final locus tags in the PGAP output, then you should register the BioProject and then the BioSample at https://submit.ncbi.nlm.nih.gov/subs/ PRIOR to running PGAP, and provide the BioProject, BioSample and the LTP that are returned in the input YAML file.
+ * If you run PGAP with an arbitrarily chosen LTP and later decide to submit the PGAP-annotated genome to GenBank, the LTP will be automatically changed to the ones assigned to the BioProject:BioSample pair during processing of the genome.
