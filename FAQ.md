@@ -43,6 +43,6 @@ $ docker run hello-world
 > 3. IP address.
 > 4. Pipeline version.
 
-**Do you support Debian 10?
+**Do you support Debian 10?**
 
 > We temporarily do not support Debian 10. We are currently working on fixing the issue behind it.
