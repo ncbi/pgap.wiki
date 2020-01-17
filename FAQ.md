@@ -46,3 +46,7 @@ $ docker run hello-world
 **Do you support Debian 10?**
 
 > We temporarily do not support Debian 10. We are currently working on fixing the issue behind it.
+
+**Will it work on any CPU**
+
+> No. The CPU must be an Intel compatible instruction set architecture which supports SSE4.2 or later. This includes most processors released after 2008 (see https://en.wikipedia.org/wiki/SSE4#SSE4.2). 
