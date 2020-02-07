@@ -52,3 +52,7 @@ To get a complete list of options, use the `-h` flag. However, here are some not
 | `-n, --report-usage-false` | Do not report to NCBI. |
 | `-o path, --output path`   | Output directory to be created, which may include a full path. |
 | `--ignore-all-errors`      | Ignore errors from quality control analysis, in order to obtain a draft annotation. |
+| `--no-internet`            | Disable internet access for all programs in pipeline. |
+| `-D <path>, --docker <path>` | Docker-compatible executable (e.g. docker, podman, singularity), which may include a full path like /usr/bin/docker |
+| `--taxcheck`               | Also calculate the Average Nucleotide Identity to type assemblies |
+| `--taxcheck-only`          | Only calculate the Average Nucleotide Identity to type assemblies, do not run PGAP|
