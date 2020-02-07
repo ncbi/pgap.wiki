@@ -15,7 +15,7 @@ A species can be confirmed by the following methods:
 - The assembly matches a type and both are of the same species.
 - The assembly matches a type and at least one is subspecies of the
 same species.
-- The assembly lacks a submitted full binomial name (i.e., submitted oraganism is a "sp.", or at genus level),
+- The assembly lacks a submitted full binomial name (i.e., submitted organism is a "sp.", or at genus level),
 matches a type, and both share the same genus.
 - The assembly matches a type of a species that was added to a
 specialized synonymy list designed to cover difficult-to-handle cases of
@@ -50,7 +50,7 @@ The taxonomy check will produce three reports:
 ## ani-tax-report.txt
 This file provides the results of the taxonomy check in text format. It includes
 - **Submitted organism name**: the organism declared by the
-submitter, along with taxid, rank (ex: species), and taxonomic lineage.
+submitter, along with NCBI taxonomy identifier, rank (ex: species), and taxonomic lineage.
 - **Predicted organism name**: the organism identity determined by
 ANI. This may be the same as the submitted organism name.
 - **Submitted organism has type**: possible values are Yes and No. Indicates whether
@@ -67,7 +67,7 @@ A table with the following columns
    - (Query coverage, Subject coverage): The percent coverage of the query (submitted sequence)
 to the subject (public type strain), and the percent coverage of the subject (public type
 strain) to the query (submitted sequence) respectively
-   - Genbank assembly ID: identifier for the GenBank assembly used in comparison.
+   - GenBank assembly ID: identifier for the GenBank assembly used in comparison.
    - Organism name: The organism name of the public type strain used for comparison.
    - Assembly accession, assembly name: The assembly accession and assembly name of the public type strain used for
 comparison.
