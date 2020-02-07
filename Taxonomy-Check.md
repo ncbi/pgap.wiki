@@ -106,6 +106,8 @@ Confidence: HIGH
 93.031 (83.9 72.5) 1485538 assembly  Rickettsia hoogstraalii (GCA_000825685.1, Rickettsia hoogstraalii Croatica)
 [...]
 ```
+In the above example, the organism was declared by the submitter to be
+*Rickettsia hoogstraalii*. The predicted organism is found to be *Rickettsia japonica* with high confidence, based on an ANI of 99.975% over 99.8% of the input sequence.
 
 Example of a CONTAMINATED report:
 ```
