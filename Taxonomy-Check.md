@@ -1,4 +1,4 @@
-The pipeline will verify the organism name provided on input when the pgap.py flags --taxcheck or --taxcheck-only are used.
+The pipeline will verify the organism name provided on input when the pgap.py flags `--taxcheck` or `--taxcheck-only` are used.
 
 The taxonomy check assesses whether the organism name provided in the YAML input file matches the input genome sequence. Using average nucleotide identity (ANI), it compares the input genome sequence to the genomes of the type strains in GenBank. In a first step, the set of type assemblies to which the input sequence is most closely related is determined via k-mer analysis. This set assemblies is then aligned to the input sequence with pairwise MegaBLAST. The percent identity of the resulting filtered reciprocal best hits is declared as the overall genome-to-type-assembly ANI.
 
