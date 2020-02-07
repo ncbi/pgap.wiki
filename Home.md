@@ -27,6 +27,7 @@ Provide some basic information and the fasta files for your genome of interest, 
 * [Quick Start](Quick-Start)
 * [Input Files](Input-Files)
 * [Output Files](Output-Files)
+* [Taxonomy Check](Taxonomy-Check)
 * [Installation](Installation)
 * [FAQs](FAQ)
 * [References](References)
