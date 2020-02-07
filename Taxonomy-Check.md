@@ -82,10 +82,8 @@ List of assemblies selected by kmer analysis for ANI calculation, and their kmer
 Example of a MISSASSIGNED report:
 ```
 ANI report for assembly: my_gc_assm_name
-Submitted organism: Rickettsia hoogstraalii (taxid = 467174, rank = species, lineage = Bacteria; Proteobacteria; Alphaproteobacteria; Rickettsiales; Rickettsiace
-ae; Rickettsieae; Rickettsia; spotted fever group)
-Predicted organism: Rickettsia japonica (taxid = 35790, rank = species, lineage = Bacteria; Proteobacteria; Alphaproteobacteria; Rickettsiales; Rickettsiaceae; R
-ickettsieae; Rickettsia; spotted fever group)
+Submitted organism: Rickettsia hoogstraalii (taxid = 467174, rank = species, lineage = Bacteria; Proteobacteria; Alphaproteobacteria; Rickettsiales; Rickettsiaceae; Rickettsieae; Rickettsia; spotted fever group)
+Predicted organism: Rickettsia japonica (taxid = 35790, rank = species, lineage = Bacteria; Proteobacteria; Alphaproteobacteria; Rickettsiales; Rickettsiaceae; Rickettsieae; Rickettsia; spotted fever group)
 Submitted organism has type: Yes
 Status: MISASSIGNED
 Confidence: HIGH
@@ -98,28 +96,38 @@ Confidence: HIGH
 97.114 (95.8 96.9) 3973378 assembly  Rickettsia rickettsii (GCA_001951015.1, ASM195101v1)
 97.115 (95.8 96.9) 3973358 assembly  Rickettsia rickettsii (GCA_001950995.1, ASM195099v1)
 97.115 (95.8 96.9) 1526588 assembly  Rickettsia rickettsii str. Iowa (GCA_000017445.3, ASM1744v3)
+94.100 (84.7 74.8) 1199088 assembly  Rickettsia tamurae (GCA_000751075.1, Rickettsia tamurae AT-1)
+94.312 (79.2 75.1) 1720158 assembly  Rickettsia monacensis (GCA_000499665.2, RMONA_1)
+94.484 (76.4 59.1) 1086398 assembly  Rickettsia buchneri (GCA_000696365.1, REISMNv1)
+99.121 (99.0 99.4)  296048 assembly  Rickettsia heilongjiangensis 054 (GCA_000221205.1, ASM22120v1)
+97.446 (96.3 97.4)  380228 assembly  Rickettsia honei RB (GCA_000263055.1, Rho1.0)
+[...]
+96.865 (94.5 92.9)  407678 assembly  Rickettsia rhipicephali str. 3-7-female6-CWPP (GCA_000284075.1, ASM28407v1)
+93.031 (83.9 72.5) 1485538 assembly  Rickettsia hoogstraalii (GCA_000825685.1, Rickettsia hoogstraalii Croatica)
 [...]
 ```
 
 Example of a CONTAMINATED report:
 ```
 ANI report for assembly: my_gc_assm_name
-Submitted organism: Staphylococcus aureus (taxid = 1280, rank = species,
-lineage = Bacteria; Firmicutes; Bacilli; Bacillales; Staphylococcaceae;
-Staphylococcus)
-Predicted organism: Staphylococcus aureus (taxid = 1280, rank = species,
-lineage = Bacteria; Firmicutes; Bacilli; Bacillales; Staphylococcaceae;
-Staphylococcus)
+Submitted organism: Staphylococcus aureus (taxid = 1280, rank = species, lineage = Bacteria; Firmicutes; Bacilli; Bacillales; Staphylococcaceae; Staphylococcus)
+Predicted organism: Staphylococcus aureus (taxid = 1280, rank = species, lineage = Bacteria; Firmicutes; Bacilli; Bacillales; Staphylococcaceae; Staphylococcus)
 Submitted organism has type: Yes
 Status: CONTAMINATED
 Confidence: HIGH
-99.045 (54.5 80.3) 4972758 assembly Ochrobactrum quorumnocens
-(GCA\_XXXXXXXXXX.1, ASMXXXXXXXXv1)
+99.045 (54.5 80.3) 4972758 assembly  Ochrobactrum quorumnocens (GCA_002278035.1, ASM227803v1)
+99.450 (31.5 94.1) 11348628 assembly  Staphylococcus aureus (GCA_006364675.1, ASM636467v1)
+99.450 (31.5 94.3) 10960368 assembly  Staphylococcus aureus subsp. aureus (GCA_006094915.1, ASM609491v1)
+99.450 (31.5 94.3) 1806888 assembly  Staphylococcus aureus subsp. aureus DSM 20231 (GCA_001027105.1, ASM102710v1)
+99.441 (31.5 94.2) 8986608 assembly  Staphylococcus aureus (GCA_900706775.1, 27323_B01)
+99.450 (31.5 95.1) 2490008 assembly  Staphylococcus aureus subsp. aureus DSM 20231 (GCA_000330825.2, SASA1.0)
+99.465 (31.4 96.1) 2855328 assembly  Staphylococcus aureus subsp. aureus NBRC 100910 (GCA_001544175.1, ASM154417v1)
+97.857 (28.8 93.1) 5947508 assembly  Staphylococcus aureus subsp. anaerobius (GCA_002902425.1, ASM290242v1)
+88.596 (38.7 58.4) 6727398 assembly  Ochrobactrum pituitosum (GCA_003049685.2, ASM304968v2)
+[...]
 ```
 In the above example, the organism was declared by the submitter to be
 *Staphylococcus aureus.* The predicted organism was in agreement, but
-there was contamination found.
-
-The contaminating organism was *Ochrobactrum quorumnocens,* which has a
+there was contamination from *Ochrobactrum quorumnocens,* which has a
 99.045 identity over 54.5% of the sequence, representing 80.3% of the
-contaminting organism's genome.
+contaminating organism's genome.
