@@ -45,7 +45,7 @@ Currently the metadata in the submol.yaml file only supports the **7-bit ASCII s
 
   * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear] after the SeqID and a space. If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
   * **organism**  
-**genus_species** - binomial species name registered in NCBI Taxonomy database for the sequenced organism (see [Taxonomy information](#Taxonomy-information) for how to find out if the name is valid)  
+**genus_species** - binomial name or, if the species is unknown, genus for the sequenced organism. This identifier must be valid in NCBI Taxonomy (see [Taxonomy information](#Taxonomy-information) for how to find out if the name is valid).  
 **strain** - optional. Strain of the sequenced organism
   * **contact info** - The main contact for this genome assembly  
     **last_name** - Last name  
@@ -120,7 +120,7 @@ How to find if your organism of interest is registered in NCBI taxonomy?
 1. Go to [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)
 1. Enter the organism name in the search box and press Search
 1. Click on the result
-1. Verify that the rank is 'species'
+1. Verify that the rank is 'genus' or more specific
 
 ## Note about locus tags
  * You can run PGAP with the locus tag prefix (LTP) of your choice, whether or not you plan to submit the annotated genome to GenBank.
