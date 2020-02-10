@@ -1,10 +1,7 @@
 **Does Docker need to be installed on my machine?**
 
-> Yes.
-
-**Do I need to be able to execute in Docker?**
-
-> Yes. If it is not already installed, follow the appropriate instructions at https://docs.docker.com/install/ for your distribution. Once it is installed, please ensure you can successfully execute the following command to test your configuration:
+> Not necessarily. You need Docker or Docker-compatible software, such as Singularity or podman. By default the pipeline runs in a Docker container. If you wish to use a compatible container technology instead, provide the path to the executable to [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) with the parameter `--docker <path>`. 
+> If, you wish to execute in Docker, follow the appropriate instructions at https://docs.docker.com/install/ for your distribution. Once it is installed, please ensure you can successfully execute the following command to test your configuration:
 
 ```shell
 $ docker run hello-world 
@@ -12,7 +9,7 @@ $ docker run hello-world
 
 **Why does my run occasionally not finish, producing no logs or message in terminal, and yet the pipeline still seem to be running?**
 
-> You are most likely running the pipeline on a remote machine over ssh, and the connection has been interrupted. Use the nohup utility, or a terminal multiplexer, such as tmux or screen when working on a remote machine, to allow pgap.py to continue in case the ssh connection is interrupted.
+> You are most likely running the pipeline on a remote machine over ssh, and the connection has been interrupted. Use the nohup utility, or a terminal multiplexer, such as tmux or screen when working on a remote machine, to allow [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) to continue in case the ssh connection is interrupted.
 
 **What are the runtime resource requirements?**
 
@@ -24,19 +21,19 @@ $ docker run hello-world
 
 **Do I need network access?**
 
-> Yes - currently several programs require network access. We are working on lifting this requirement
+> No. To run PGAP without accessing the network, make sure to set the flag `--no-internet` of [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). It will disable internet access for all programs in the pipeline.
 
 **Can I run PGAP on a metagenomic sample?**
 
-> No. PGAP runs on a single genome at a time. It uses the species provided on input by the user to determine sets of proteins to align to the genome for gene prediction. The user is therefore required to associate a species-level organism name with the input FASTA.
+> No. PGAP runs on a single genome at a time. It uses the genus of the organism provided on input by the user to determine sets of proteins to align to the genome for gene prediction. The user is therefore required to associate a genus- or species-lvel organism name with the input FASTA.
 
 **What if PGAP fails in the validation of the input FASTA?**
 
-> PGAP validates input FASTA files and fails by default if a genome contains vector or adaptor contamination, or is smaller or larger than expected for the species. For species for which no [size range](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz) is defined, the minimum and maximum size allowed for the input genome are 15 Kb and 100 Mb respectively. You can choose to ignore the validation errors by setting the flag `--ignore-all-errors` in [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). Keep in mind that the annotation obtained with the `--ignore-all-errors` flag may not comply with GenBank's standards of quality. 
+> PGAP validates input FASTA files and fails by default if a genome contains vector or adaptor contamination, or is smaller or larger than expected for the species. For organisms for which no [size range](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz) is defined, the minimum and maximum size allowed for the input genome are 15 Kb and 100 Mb respectively. You can choose to ignore the validation errors by setting the flag `--ignore-all-errors` in [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). Keep in mind that the annotation obtained with the `--ignore-all-errors` flag may not comply with GenBank's standards of quality. 
 
 **What information is reported to NCBI when I turn on the report usage flag (`-r` or `--report-usage-true`)?**
 
-> For each run of the pipeline, two reports will be generated. One at the beginning, and one at the end. We collect:
+> For each run of the pipeline, two reports will be generated. One at the beginning, and one at the end. These reports help us measure our impact on the community, which in turns helps us get funds, so please report your usage. We collect:
 > 
 > 1. Date and time.
 > 2. A randomly generated UUID for each run.
