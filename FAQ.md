@@ -1,6 +1,6 @@
 **Does Docker need to be installed on my machine?**
 
-> Not necessarily. You need Docker or Docker-compatible software, such as Singularity or podman. By default the pipeline runs in a Docker container. If you wish to use a compatible container technology instead, provide the path to the executable to [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) with the parameter `--docker <path>`. 
+> Not necessarily. You need Docker or Docker-compatible software, such as Singularity or podman. By default the pipeline runs in a Docker container. If you wish to use a compatible container technology instead, provide the path to [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) with the parameter `--docker <path>`. 
 > If, you wish to execute in Docker, follow the appropriate instructions at https://docs.docker.com/install/ for your distribution. Once it is installed, please ensure you can successfully execute the following command to test your configuration:
 
 ```shell
@@ -17,7 +17,7 @@ $ docker run hello-world
 
 **Can I run under MacOS or Windows?**
 
-> Although Linux is our primary development platform, we do support running under other operating systems using [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). You will still need Python 3.6 or greater, and Docker. Ensure that Docker is running with Linux support enabled. See this [blog post](https://blog.docker.com/2016/03/docker-for-mac-windows-beta/) for more information. Note that for both Windows and OSX you might need to increase the default amount of memory available to the Docker containers. Please see the runtime resource requirements above.
+> Although Linux is our primary development platform, we can run under other operating systems using [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). You will still need Python 3.6 or greater, and Docker. Ensure that Docker is running with Linux support enabled. See this [blog post](https://blog.docker.com/2016/03/docker-for-mac-windows-beta/) for more information. Note that for both Windows and OSX you might need to increase the default amount of memory available to the Docker containers. Please see the runtime resource requirements above.
 
 **Do I need network access?**
 
