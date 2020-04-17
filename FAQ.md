@@ -7,29 +7,50 @@
 $ docker run hello-world 
 ```
 
-**Why does my run occasionally not finish, producing no logs or message in terminal, and yet the pipeline still seem to be running?**
+**How long does PGAP take to run?**
 
-> You are most likely running the pipeline on a remote machine over ssh, and the connection has been interrupted. Use the nohup utility, or a terminal multiplexer, such as tmux or screen when working on a remote machine, to allow [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) to continue in case the ssh connection is interrupted.
+> It largely depends on the size of the genome and the number of CPUs. In our hands, the Mycoplasma genitalium genome (0.58 Mb) distributed with the software takes about 1.5 hour, and a 5.7 Mb E.coli genome takes about 6.75 hours on a AWS m5.2xlarge instance (8 CPU and 32 GB RAM).
+
 
 **What are the runtime resource requirements?**
 
 > The amount varies based upon the size and complexity of the input genome. Typically we run on instances using 8 CPUs and 32GB of memory to be safe. However you can get away with only 8GB for smaller genomes. You may have to decrease the number of CPUs to fit your available memory. Around 2GB-4GB per CPU is recommended.
 
+
+**The annotation fails. What can I try?**
+
+> If you haven't yet, test your installation on the Mycoplasma genitalium genome distributed with the software (MG37), to verify your platform is configured correctly. If this test doesn't succeed, try reinstalling fresh.
+Second, try maximizing memory and reducing CPU. Too little memory can lead to sporadic failures. As specified above, we recommend at a minimum to 2 GB memory per CPU. If using Docker, you can specify the number of CPUs with the [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) `--cpus` and memory `--memory` parameters. If that succeeds, then start increasing CPUs and then decreasing memory to optimize performance while still succeeding.
+
+
+**Why does my run occasionally not finish, producing no logs or message in terminal, and yet the pipeline still seem to be running?**
+
+> You are most likely running the pipeline on a remote machine over ssh, and the connection has been interrupted. Use the nohup utility, or a terminal multiplexer, such as tmux or screen when working on a remote machine, to allow [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) to continue in case the ssh connection is interrupted.
+
+
 **Can I run under MacOS or Windows?**
 
-> Although Linux is our primary development platform, we can run under other operating systems using [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). You will still need Python 3.6 or greater, and Docker. Ensure that Docker is running with Linux support enabled. See this [blog post](https://blog.docker.com/2016/03/docker-for-mac-windows-beta/) for more information. Note that for both Windows and OSX you might need to increase the default amount of memory available to the Docker containers. Please see the runtime resource requirements above.
+> Although Linux is our primary development platform, we have run under other operating systems using [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). You will still need Python 3.6 or greater, and Docker. Ensure that Docker is running with Linux support enabled. See this [blog post](https://blog.docker.com/2016/03/docker-for-mac-windows-beta/) for more information. Note that for both Windows and OSX you might need to increase the default amount of memory available to the Docker containers. Please see the runtime resource requirements above.
 
 **Do I need network access?**
 
 > No. To run PGAP without accessing the network, make sure to set the flag `--no-internet` of [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). It will disable internet access for all programs in the pipeline.
 
+
+**Can I run PGAP in distributed compute clusters (UGE/SGE, SLURM, Biowulf)?**
+
+> Maybe. While nothing in the software intentionally prevents use on a cluster, we cannot provide assistance for this use case, given the additional complexity. Feel free to try and tell us about your experience. Be aware that internet access is usually unavailable on clustered environments, so you may need to turn on the `--no-internet` option in [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) (see above).
+
+
 **Can I run PGAP on a metagenomic sample?**
 
 > No. PGAP runs on a single genome at a time. It uses the genus of the organism provided on input by the user to determine sets of proteins to align to the genome for gene prediction. The user is therefore required to associate a genus- or species-lvel organism name with the input FASTA.
 
+
 **What if PGAP fails in the validation of the input FASTA?**
 
 > PGAP validates input FASTA files and fails by default if a genome contains vector or adaptor contamination, or is smaller or larger than expected for the species. For organisms for which no [size range](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz) is defined, the minimum and maximum size allowed for the input genome are 15 Kb and 100 Mb respectively. You can choose to ignore the validation errors by setting the flag `--ignore-all-errors` in [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). Keep in mind that the annotation obtained with the `--ignore-all-errors` flag may not comply with GenBank's standards of quality. 
+
 
 **What information is reported to NCBI when I turn on the report usage flag (`-r` or `--report-usage-true`)?**
 
@@ -40,10 +61,12 @@ $ docker run hello-world
 > 3. IP address.
 > 4. Pipeline version.
 
+
 **Do you support Debian 10?**
 
 > We temporarily do not support Debian 10. We are currently working on fixing the issue behind it.
 
-**Will it work on any CPU**
+
+**Will it work on any CPU?**
 
 > No. The CPU must be an Intel compatible instruction set architecture which supports SSE4.2 or later. This includes most processors released after 2008 (see https://en.wikipedia.org/wiki/SSE4#SSE4.2). 
