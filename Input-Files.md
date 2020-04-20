@@ -16,7 +16,8 @@ The SeqIDs must:
   * Stretches of 10 Ns or more will be considered gaps of known length. 
   
 ## Metadata files
-The attributes of the genome assembly must be provided as two files in YAML format:
+The attributes of the genome assembly must be provided as two files in YAML format.  
+:warning: for indentations, make sure to use spaces rather than tabs!
 
 ### Generic YAML file
 Provides the necessary information for running the pipeline.  
