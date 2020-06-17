@@ -44,11 +44,11 @@ Some of this information is optional.
 
 Currently the metadata in the submol.yaml file only supports the **7-bit ASCII subset of Unicode**. We are working on supporting the full UTF-8 character set.
 
-  * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear] after the SeqID and a space. If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
+  * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear], after the SeqID and a space (e.g. `>seq1 [topology=circular]`). If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
   * **organism**  
 **genus_species** - binomial name or, if the species is unknown, genus for the sequenced organism. This identifier must be valid in NCBI Taxonomy (see [Taxonomy information](#Taxonomy-information) for how to find out if the name is valid).  
 **strain** - optional. Strain of the sequenced organism
-  * **contact info** - The main contact for this genome assembly  
+  * **contact info** - optional, but include if intending to submit to GenBank. The main contact for this genome assembly  
     **last_name** - Last name  
     **first_name** - First name  
     **email** - Email address  
@@ -61,7 +61,7 @@ Currently the metadata in the submol.yaml file only supports the **7-bit ASCII s
     **state** - State or region   
     **postal_code**: Postal code  
     **country** - Country  
-  * **authors** - Author(s) of the genome assembly. Authors can be different from the contact.   
+  * **authors** - optional, but include if intending to submit to GenBank. Author(s) of the genome assembly. Authors can be different from the contact.   
     **last_name** - Last name  
     **first_name** - First name  
     **middle_initial** - optional. First letter of middle name.  
