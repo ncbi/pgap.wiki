@@ -9,19 +9,21 @@ $ docker run hello-world
 
 **How long does PGAP take to run?**
 
-> It largely depends on the size of the genome and the number of CPUs. In our hands, the Mycoplasma genitalium genome (0.58 Mb) distributed with the software takes about 1.5 hour, and a 5.7 Mb E.coli genome takes about 6.75 hours on a AWS m5.2xlarge instance (8 CPU and 32 GB RAM).
+> It largely depends on the size of the genome and the number of CPUs. In our hands, the _Mycoplasma genitalium_ genome (0.58 Mb) distributed with the software takes about 1.5 hour, and a 5.7 Mb E.coli genome takes about 6.75 hours on a AWS m5.2xlarge instance (8 CPU and 32 GB RAM).
 
 
 **What are the runtime resource requirements?**
 
-> The amount varies based upon the size and complexity of the input genome. Typically we run on instances using 8 CPUs and 32GB of memory to be safe. However you can get away with only 8GB for smaller genomes. You may have to decrease the number of CPUs to fit your available memory. Around 2GB-4GB per CPU is recommended.
+> The amount varies based upon the size and complexity of the input genome. Typically we run on instances using 8 CPUs and 32 GB of memory to be safe. However you can get away with only 8 GB for smaller genomes. You may have to decrease the number of CPUs to fit your available memory. 2 GB to 4 GB per CPU is recommended.
 
 
 **The annotation fails. What can I try?**
 
-> If you haven't yet, test your installation on the Mycoplasma genitalium genome distributed with the software (MG37), to verify your platform is configured correctly. If this test doesn't succeed, try reinstalling fresh.
-Second, try maximizing memory and reducing CPU. Too little memory can lead to sporadic failures. As specified above, we recommend at a minimum to 2 GB memory per CPU. If using Docker, you can specify the number of CPUs with the [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) `--cpus` and memory `--memory` parameters. If that succeeds, then start increasing CPUs and then decreasing memory to optimize performance while still succeeding.
+> If you haven't yet, test your installation on the _Mycoplasma genitalium_ genome distributed with the software (MG37), to verify your platform is configured correctly. If this test doesn't succeed, try reinstalling fresh.
+Second, too little memory can lead to sporadic failures, so if you can, try running on a machine with more memory per CPU. As specified above, a minimum of 2 GB memory per CPU is recommended and will be sufficient for most genomes, but increasing the memory to 4 or 6 GB may circumvent failures. 
 
+**Changing --cpu and --memory has no effect. What can I do?** 
+> Unfortunately, we have become aware that the `--cpus` and `--memory` parameters of [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) do not have an effect. We are actively working on a solution. In the meantime, if you have the option, try running PGAP on a machine with more memory per CPU (see above).
 
 **Why does my run occasionally not finish, producing no logs or message in terminal, and yet the pipeline still seem to be running?**
 
@@ -69,4 +71,7 @@ Second, try maximizing memory and reducing CPU. Too little memory can lead to sp
 
 **Will it work on any CPU?**
 
-> No. The CPU must be an Intel compatible instruction set architecture which supports SSE4.2 or later. This includes most processors released after 2008 (see https://en.wikipedia.org/wiki/SSE4#SSE4.2). 
+> No. The CPU must be an Intel compatible instruction set architecture which supports SSE4.2 or later. This includes most processors released after 2008 (see https://en.wikipedia.org/wiki/SSE4#SSE4.2).
+
+**I need help diagnosing a failure. What files do I need to provide?**
+> Please run PGAP with the `--debug` flag, open an issue and attach an archive (e.g. zip or tarball) of the logs in the directory: `debug/tmp-outdir/*/*.log` 
