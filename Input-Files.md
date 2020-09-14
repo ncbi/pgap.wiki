@@ -23,13 +23,11 @@ The attributes of the genome assembly must be provided as two files in YAML form
 Provides the necessary information for running the pipeline.  
 All fields are required.
 
-* **report_usage** - Set to true if you wish to notify NCBI that you use the pipeline. The information collected is the start time, stop time and the IP address of the host. It helps us measure the usage and impact of our products and decide how to allocate resources.  
 * **fasta** - Path to the genome assembly fasta file (see above, [Genome assembly sequence file](#Genome-assembly-sequence-file))   
 * **submol** - Path to the file specifying the origin of the genome assembly (see below)  
 
 Example
 ```
-report_usage: true 
 fasta: 
     class: File
     location: Ecoli1_genomic.fna
