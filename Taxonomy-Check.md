@@ -1,6 +1,6 @@
 The pipeline will verify the organism name provided on input when the pgap.py flag `--taxcheck` or `--taxcheck-only` are used.
 
-The taxonomy check assesses whether the organism name provided in the YAML input file matches the input genome sequence. Using average nucleotide identity (ANI), it compares the input genome sequence to the genomes of the type strains in GenBank. In a first step, the set of type assemblies to which the input sequence is most closely related is determined via k-mer analysis. This set assemblies is then aligned to the input sequence with pairwise MegaBLAST. The percent identity of the resulting filtered reciprocal best hits is declared as the overall genome-to-type-assembly ANI.
+The taxonomy check assesses whether the organism name provided in the YAML input file matches the input genome sequence. Using average nucleotide identity (ANI), it compares the input genome sequence to the genomes of the type strains in GenBank. In a first step, the set of type assemblies to which the input sequence is most closely related is determined via k-mer analysis. This set of assemblies is then aligned to the input sequence with pairwise MegaBLAST. The percent identity of the resulting filtered reciprocal best hits is declared as the overall genome-to-type-assembly ANI.
 
 For most species, we use an ANI threshold of 96% identity and a minimum coverage threshold of 80% of both the query and the type assembly to declare that a query assembly matches a type assembly with high confidence.
 
@@ -74,9 +74,6 @@ comparison.
 
 ## ani-tax-report.xml
 The same data as ani-tax-report.txt, but in XML format.
-
-## kmer-tax-report.xml
-List of assemblies selected by kmer analysis for ANI calculation, and their kmer distance to the query assembly, in XML format.
 
 # Example reports
 Example of a MISSASSIGNED report:
