@@ -71,6 +71,7 @@ Currently the metadata in the submol.yaml file only supports the **7-bit ASCII s
   * **sra** - optional. Sequence reads used to build the assembly   
     **accession** - Sequence Read Archive (SRA) accession for the run (with SRR, ERR or DRR prefix)   
   * **publications** - optional. Publication describing the genome assembly   
+  ** **publication.status** - can be only one of: "published", "in-press", "unpublished"
     **pmid** - PubMed ID for the publication
 
 Example:
