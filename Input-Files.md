@@ -14,6 +14,8 @@ The SeqIDs must:
   * There should be no N at the beginning or end of each sequence.
   * No sequence should be all Ns.
   * Stretches of 10 Ns or more will be considered gaps of known length. 
+
+Subsequent part of the header can contain [location=<value>] identifier as well as [plasmid-name=<value>] identifier. "location" value could be "plasmid" or "chromosome". 
   
 ## Metadata files
 The attributes of the genome assembly must be provided as two files in YAML format.  
