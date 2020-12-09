@@ -15,7 +15,7 @@ The SeqIDs must:
   * No sequence should be all Ns.
   * Stretches of 10 Ns or more will be considered gaps of known length. 
 
-Subsequent part of the header can contain [location=<value>] identifier as well as [plasmid-name=<value>] identifier. "location" value could be "plasmid" or "chromosome". 
+Subsequent part of the header can contain [location=<value>] identifier as well as [plasmid-name=<value>] identifier. "location" value could be "plasmid" or "chromosome". User must specified [location=plasmid] modifier in the header of corresponding sequences in FASTA file for this molecule to be annotated as plasmid.
   
 ## Metadata files
 The attributes of the genome assembly must be provided as two files in YAML format.  
