@@ -4,14 +4,14 @@ To annotate a genome with PGAP using the instructions in [Quick Start](Quick-Sta
 The sequences constituting the genome assembly should be provided in a fasta file.   
 The genome assembly size (measured as the count of bases in the input fasta sequences ignoring Ns) must be within [the reasonable range expected for the organism](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz). If the size range is not known for the genus species, the minimum and maximum size allowed are 15 Kb and 100 Mb respectively.
 
-### Definition line 
+### Definition lines 
 Each sequence in the file must have a definition line beginning with '>' and a unique identifier (SeqID), eg *>contig001* or *>contig002*.   
 The SeqIDs must:
   1. Be less than 50 characters long
   2. Only include letters, digits, hyphens (-), underscores (_), periods (.), colons (:), asterisks (*), and number signs (#).
   3. Be unique within a genome
 
-:warning: **plasmid** sequences must be marked as such in the definition line using the tag value pair `[location = plasmid]`, after the SeqID. In addition, the name of the plasmid can be provided as `[plasmid-name=<value>]`. For example:   
+:warning: **plasmid** sequences must be marked as such in the definition line using the tag value pair `[location = plasmid]`, after the SeqID. In addition, [the name of the plasmid](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit/#chr_names) can be provided as `[plasmid-name=<value>]`. For example:   
 *>contig001 [location = plasmid] [plasmid-name = pABC01]*
 indicates that the sequence contig001 is part of the plasmid pABC01.
 Sequences that do not have the location modifier are assumed to be chromosomal (`[location = chromosome]`).   
