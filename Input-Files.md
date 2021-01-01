@@ -1,25 +1,38 @@
 To annotate a genome with PGAP using the instructions in [Quick Start](Quick-Start), two types of input files are necessary: 
 
 ## Genome assembly sequence file
-The sequences constituting the genome assembly should be provided in a fasta file. 
-  * Each sequence in the file must have a definition line beginning with '>' and a unique identifier (SeqID), eg *>contig001* or *>contig002*.  
-  * The genome assembly size (measured as the count of bases in the input fasta sequences ignoring Ns) must be within [the reasonable range expected for the organism](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz). If the size range is not known for the genus species, the minimum and maximum size allowed are 15 Kb and 100 Mb respectively.
+The sequences constituting the genome assembly should be provided in a fasta file.   
+The genome assembly size (measured as the count of bases in the input fasta sequences ignoring Ns) must be within [the reasonable range expected for the organism](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz). If the size range is not known for the genus species, the minimum and maximum size allowed are 15 Kb and 100 Mb respectively.
 
+### Definition line 
+Each sequence in the file must have a definition line beginning with '>' and a unique identifier (SeqID), eg *>contig001* or *>contig002*.   
 The SeqIDs must:
   1. Be less than 50 characters long
   2. Only include letters, digits, hyphens (-), underscores (_), periods (.), colons (:), asterisks (*), and number signs (#).
   3. Be unique within a genome
 
-  * All sequences must be 199 nucleotides or more.
+:warning: **plasmid** sequences must be marked as such in the definition line using the tag value pair `[location = plasmid]`, after the SeqID. In addition, the name of the plasmid can be provided as `[plasmid-name=<value>]`. For example:   
+*>contig001 [location = plasmid] [plasmid-name = pABC01]*
+indicates that the sequence contig001 is part of the plasmid pABC01.
+Sequences that do not have the location modifier are assumed to be chromosomal (`[location = chromosome]`).   
+
+If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each circular sequence with the tag value pair `[topology=circular]`, after the SeqID or another tag value pair and a space. For example,    
+*>contig001 [location = plasmid] [plasmid-name = pABC01] [topology=circular]*   
+indicates that the sequence contig001 is the circular plasmid pABC01.
+Sequences that do not have the topology tag value pair are assumed to be linear (`[topology=linear]`). Note that the topology can be set in the Metadata YAML file if all sequences are linear or all sequences are circular.
+
+### Sequences
+  * All sequences must be 200 nucleotides or more.
   * There should be no N at the beginning or end of each sequence.
   * No sequence should be all Ns.
   * Stretches of 10 Ns or more will be considered gaps of known length. 
 
-Subsequent part of the header can contain [location=<value>] identifier as well as [plasmid-name=<value>] identifier. "location" value could be "plasmid" or "chromosome". User must specified [location=plasmid] modifier in the header of corresponding sequences in FASTA file for this molecule to be annotated as plasmid.
-  
 ## Metadata files
-The attributes of the genome assembly must be provided as two files in YAML format.  
-:warning: for indentations, make sure to use spaces rather than tabs!
+The attributes of the genome assembly must be provided as two files in [YAML](https://en.wikipedia.org/wiki/YAML) format.  
+:warning: Note that YAML is a standard, human-readable format, but it is unforgiving and care is needed to write [valid YAML](https://yaml.org/):      
+  * for indentations, make sure to use spaces rather than tabs!   
+  * We recommend using a text editor that supports YAML validation, such as [VS Code](https://code.visualstudio.com/) with the [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) extension, or other [Supporting editors](https://www.schemastore.org/json/).   
+  * The schema to validate the YAML is available from the [Schema Store](https://www.schemastore.org/json/) under [pgap_yaml_input_reader](https://json.schemastore.org/pgap_yaml_input_reader). Supporting editors may use it automatically.
 
 ### Generic YAML file
 Provides the necessary information for running the pipeline.  
@@ -34,15 +47,16 @@ fasta:
     class: File
     location: Ecoli1_genomic.fna
 submol:
-  class: File
-  location: E_coli1.yaml
+    class: File
+    location: E_coli1_submol.yaml
 ```
 
 ### Metadata YAML file (submol)
-*submol* in the generic YAML file described above points to a another file in the same directory, the metadata file. This metadata file provides the information to include in the output of PGAP. 
-Some of this information is optional.
+*submol*, in the generic YAML file described above, points to another YAML file in the same directory, the metadata file. This file should preferably be named `submol*.yaml` so it may be recognized by your YAML editor.   
+  
+The information that can be provided in the file is described below. Note that **the only required field is the organism name**, but **additional information must be included if you plan to submit the results to GenBank**. 
 
-Currently the metadata in the submol.yaml file only supports the **7-bit ASCII subset of Unicode**. We are working on supporting the full UTF-8 character set.
+Currently the metadata in the submol.yaml file only supports the **7-bit ASCII subset of Unicode**. We are working on supporting the full UTF-8 character set.   
 
   * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear], after the SeqID and a space (e.g. `>seq1 [topology=circular]`). If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
   * **organism**  
@@ -73,7 +87,7 @@ Currently the metadata in the submol.yaml file only supports the **7-bit ASCII s
   * **sra** - optional. Sequence reads used to build the assembly   
     **accession** - Sequence Read Archive (SRA) accession for the run (with SRR, ERR or DRR prefix)   
   * **publications** - optional. Publication describing the genome assembly   
-  ** **publication.status** - can be only one of: "published", "in-press", "unpublished"
+    **publication.status** - can be only one of: "published", "in-press", "unpublished"   
     **pmid** - PubMed ID for the publication
 
 Example:
