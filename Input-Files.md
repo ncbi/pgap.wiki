@@ -11,12 +11,12 @@ The SeqIDs must:
   2. Only include letters, digits, hyphens (-), underscores (_), periods (.), colons (:), asterisks (*), and number signs (#).
   3. Be unique within a genome
 
-:warning: **plasmid** sequences must be marked as such in the definition line using the tag value pair `[location = plasmid]`, after the SeqID. In addition, [the name of the plasmid](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit/#chr_names) can be provided as `[plasmid-name=<value>]`. For example:   
-*>contig001 [location = plasmid] [plasmid-name = pABC01]*
+:warning: If some sequences in the assembled genome are known to be from **plasmids** and others from the chromosome, include the location in the definition line of each plasmid sequence with the tag value pair `[location=plasmid]`, after the SeqID or another tag value pair and a space. In addition, [the name of the plasmid](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit/#chr_names) can be provided as `[plasmid-name=<value>]`. For example:   
+*>contig001 [location = plasmid] [plasmid-name = pABC01]*   
 indicates that the sequence contig001 is part of the plasmid pABC01.
-Sequences that do not have the location modifier are assumed to be chromosomal (`[location = chromosome]`).   
+Sequences that do not have the location modifier are assumed to be chromosomal (`[location = chromosome]`). Note that the location can be set globally in the Metadata YAML file (see below) if ALL sequences are chromosomal or all sequences are plasmid.   
 
-If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each circular sequence with the tag value pair `[topology=circular]`, after the SeqID or another tag value pair and a space. For example,    
+:warning: If some sequences in the assembled genome are **circular** and others linear, include the topology in the definition line of each circular sequence with the tag value pair `[topology=circular]`, after the SeqID or another tag value pair and a space. For example:    
 *>contig001 [location = plasmid] [plasmid-name = pABC01] [topology=circular]*   
 indicates that the sequence contig001 is the circular plasmid pABC01.
 Sequences that do not have the topology tag value pair are assumed to be linear (`[topology=linear]`). Note that the topology can be set in the Metadata YAML file if all sequences are linear or all sequences are circular.
@@ -58,7 +58,8 @@ The information that can be provided in the file is described below. Note that *
 
 Currently the metadata in the submol.yaml file only supports the **7-bit ASCII subset of Unicode**. We are working on supporting the full UTF-8 character set.   
 
-  * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair [topology=circular] or [topology=linear], after the SeqID and a space (e.g. `>seq1 [topology=circular]`). If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be presumed to be linear.
+  * **topology** - optional. Topology of the sequences included in the fasta file. Possible values are linear or circular. Circular means that the first base in the sequence is adjacent to the last base. Please provide the topology in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are circular and others linear, include the topology in the definition line of each sequence in the fasta file with the tag value pair `[topology=circular]` or `[topology=linear]`, after the SeqID and a space (e.g. `>seq1 [topology=circular]`). If the topology is provided in neither the metadata YAML nor the fasta file, the sequences will be assumed to be linear.
+  * **location** - optional. Location in the cell of the sequences in the fasta file. Possible values are plasmid or chromosome. Similarly to topology, please provide the location in the metadata YAML file only if it is applicable to ALL sequences in the fasta file. If some sequences in the assembled genome are from the chromosome and others are from plasmids, include the location in the definition line of each sequence in the fasta file with the tag value pair `[location=plasmid]` or `[location=chromosome]`, after the SeqID and a space (e.g. `>seq1 [location=plasmid]`). If the location is provided in neither the metadata YAML nor the fasta file, the sequences will be assumed to be chromosomal.
   * **organism**  
 **genus_species** - binomial name or, if the species is unknown, genus for the sequenced organism. This identifier must be valid in NCBI Taxonomy (see [Taxonomy information](#Taxonomy-information) for how to find out if the name is valid).  
 **strain** - optional. Strain of the sequenced organism
@@ -93,6 +94,7 @@ Currently the metadata in the submol.yaml file only supports the **7-bit ASCII s
 Example:
 ```
 topology: 'circular'
+location: 'chromosome'
 organism:
     genus_species: 'Escherichia coli'
     strain: 'my_strain'
