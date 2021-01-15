@@ -12,7 +12,7 @@ other mobile elements.
 NCBI has developed an automatic prokaryotic genome annotation pipeline
 that combines ab initio gene prediction algorithms with homology based
 methods. PGAP was originally developed in 2001 and is regularly
-upgraded to improve structural and functional annotation (see [Haft DH
+upgraded to improve structural and functional annotation (see [Li W, O'Neill KR et al](https://www.ncbi.nlm.nih.gov/pubmed/33270901) 2021, [Haft DH
 et al](https://www.ncbi.nlm.nih.gov/pubmed/29112715) 2018 and
 [Tatusova et al](https://www.ncbi.nlm.nih.gov/pubmed/27342282)
 2016). Recent improvements include the use of curated protein profile
