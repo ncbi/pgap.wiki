@@ -1,6 +1,6 @@
 **Does Docker need to be installed on my machine?**
 
-> Not necessarily. You need Docker or Docker-compatible software, such as Singularity or podman. By default the pipeline runs in a Docker container. If you wish to use a compatible container technology instead, provide the path to [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) with the parameter `--docker <path>`. 
+> Not necessarily. You need Docker or Docker-compatible software, such as Singularity or Podman. By default the pipeline runs in a Docker container. If you wish to use a compatible container technology instead, provide the path to [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) with the parameter `--docker <path>`. 
 > If, you wish to execute in Docker, follow the appropriate instructions at https://docs.docker.com/install/ for your distribution. Once it is installed, please ensure you can successfully execute the following command to test your configuration:
 
 ```shell
@@ -23,7 +23,7 @@ $ docker run hello-world
 Second, too little memory can lead to sporadic failures, so if you can, try running on a machine with more memory per CPU. As specified above, a minimum of 2 GB memory per CPU is recommended and will be sufficient for most genomes, but increasing the memory to 4 or 6 GB may circumvent failures. 
 
 **Changing --cpu and --memory has no effect. What can I do?** 
-> Unfortunately, we have become aware that the `--cpus` and `--memory` parameters of [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) do not have an effect. We are actively working on a solution. In the meantime, if you have the option, try running PGAP on a machine with more memory per CPU (see above).
+> This is mostly fixed in release 2021-01-11.build5132. The value provided to the `--cpu` parameter is now correctly passed to the container, whether Docker, Podman or Singularity. Memory limits (provided with `--memory`) are now supported for Docker and Podman, but not for Singularity.
 
 **Why does my run occasionally not finish, producing no logs or message in terminal, and yet the pipeline still seem to be running?**
 
@@ -75,3 +75,6 @@ Second, too little memory can lead to sporadic failures, so if you can, try runn
 
 **I need help diagnosing a failure. What files do I need to provide?**
 > Please run PGAP with the `--debug` flag, open an issue and attach an archive (e.g. zip or tarball) of the logs in the directory: `debug/tmp-outdir/*/*.log` 
+
+**Do you provide PGAP as Singularity images?**
+> No. Unfortunately, we cannot provide direct Singularity support at this time, due to lack of expertise and competing priorities. We are able to host files (on FTP/HTTP, AWS S3, and GCS storage) and host Docker images on DockerHub. If the community is able to provide us instructions for supporting Singularity images under that constraint, we will be happy to follow up.
