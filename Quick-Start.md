@@ -61,3 +61,4 @@ To get a complete list of options, use the `-h` flag. However, here are some not
 | `-D <path>, --docker <path>` | Docker-compatible executable (e.g. docker, podman, singularity), which may include a full path like /usr/bin/docker |
 | `--taxcheck`               | Also calculate the Average Nucleotide Identity to type assemblies |
 | `--taxcheck-only`          | Only calculate the Average Nucleotide Identity to type assemblies, do not run PGAP|
+| `-d, --debug`              | Debug mode. Retain intermediate files needed for [investigating failures](https://github.com/ncbi/pgap/wiki/FAQ) |
