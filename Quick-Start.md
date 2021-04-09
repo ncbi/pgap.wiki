@@ -28,7 +28,7 @@ $ wget https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
 depending upon which utility your system has installed. If one does
 not work, try the other.
 
-Then try running the pipeline on the Mycoplasma genitalium genome provided with the installation:
+Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
 ```shell
 $ chmod +x pgap.py
 $ ./pgap.py --update # required files are downloaded and extracted
