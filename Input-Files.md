@@ -131,6 +131,8 @@ publications:
         pmid: 29112715
 ```
 
+Important! Please do not use empty fields. 
+
 ## Taxonomy information
 
 How to find if your organism of interest is registered in NCBI taxonomy?
