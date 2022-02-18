@@ -7,7 +7,6 @@ To run the PGAP pipeline you will need:
 * the ability to run Docker (see https://docs.docker.com/install/ if it is not already installed), Singularity, or Podman
 * about 100GB of storage for the supplemental data and working space,
 * and 2GB-4GB of memory available per CPU used by your container.
-* Debian 10 is currently not supported.
 * The CPU must have SSE 4.2 support (released in 2008).
 
 ## To Note
@@ -61,4 +60,5 @@ To get a complete list of options, use the `-h` flag. However, here are some not
 | `-D <path>, --docker <path>` | Docker-compatible executable (e.g. docker, podman, singularity), which may include a full path like /usr/bin/docker |
 | `--taxcheck`               | Also calculate the Average Nucleotide Identity to type assemblies |
 | `--taxcheck-only`          | Only calculate the Average Nucleotide Identity to type assemblies, do not run PGAP|
+| `--auto-correct-tax`       | Override the organism provided in the input YAML file, if the taxcheck predicts a different organism with high confidence. Use in combination with the `--taxcheck` flag |
 | `-d, --debug`              | Debug mode. Retain intermediate files needed for [investigating failures](https://github.com/ncbi/pgap/wiki/FAQ) |
