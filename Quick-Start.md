@@ -26,11 +26,13 @@ $ wget https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
 ```
 depending upon which utility your system has installed. If one does
 not work, try the other.
-
-Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
+Install the pipeline. By default it will install in `$HOME/.pgap`, but this location can be changed by setting environmental variable `PGAP_INPUT_DIR`.
 ```shell
 $ chmod +x pgap.py
 $ ./pgap.py --update # required files are downloaded and extracted
+```
+Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
+```shell
 $ ./pgap.py -r -o mg37_results test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
 ```
 
