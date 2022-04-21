@@ -34,7 +34,7 @@ $ ./pgap.py --update # required files are downloaded and extracted
 ```
 Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
 ```shell
-$ ./pgap.py -r -o mg37_results test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
+$ ./pgap.py -r -o mg37_results $HOME/.pgap/test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
 ```
 
 Output will be located in the `mg37_results` subdirectory as specified by the `-o` flag. If that directory exists, then a new directory will be created, with a version number appended.
