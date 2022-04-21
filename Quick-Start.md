@@ -26,6 +26,7 @@ $ wget https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
 ```
 depending upon which utility your system has installed. If one does
 not work, try the other.
+
 Install the pipeline. By default it will install in `$HOME/.pgap`, but this location can be changed by setting environmental variable `PGAP_INPUT_DIR`.
 ```shell
 $ chmod +x pgap.py
