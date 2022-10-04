@@ -52,3 +52,9 @@ Commons Attribution-ShareAlike 4.0 license.  Please see
 of the license and
 (https://creativecommons.org/licenses/by-sa/4.0/legalcode) to see the
 full text.
+
+### Check-M
+
+GNU General Public License v3.0
+
+Permissions of this strong copyleft license are conditioned on making available complete source code of licensed works and modifications, which include larger works using a licensed work, under the same license. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights.
