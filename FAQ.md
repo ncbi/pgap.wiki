@@ -38,6 +38,13 @@ Second, too little memory can lead to sporadic failures, so if you can, try runn
 
 > No. To run PGAP without accessing the network, make sure to set the flag `--no-internet` of [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). It will disable internet access for all programs in the pipeline.
 
+> You will still need Internet access to install PGAP. One of the ways to do that is to install it on a common network area at internet-accessible host and use it on an airgapped host via setting up envar PGAP_INPUT_DIR: 
+```
+export PGAP_INPUT_DIR=/network/accessible/directory
+./pgap.py  --no-internet --no-self-update  ....
+```
+
+
 
 **Can I run PGAP in distributed compute clusters (UGE/SGE, SLURM, Biowulf)?**
 
