@@ -22,7 +22,7 @@ $ curl -OL https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
 ```
 or
 ```shell
-$ wget https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
+$ wget -O pgap.py https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py
 ```
 depending upon which utility your system has installed. If one does
 not work, try the other.
