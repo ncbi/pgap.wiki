@@ -24,4 +24,4 @@ format `YYYY-MM-DD.build####`.
 
 ## Running the pipeline on a test genome
 
-Example genomes and input files may be found in https://s3.amazonaws.com/pgap-data/test_genomes-[version].tgz). See [Input Files](Input-Files) section to prepare your own genomes.
+Example genomes and input files may be found in https://s3.amazonaws.com/pgap-data/test_genomes-[version].tgz. See [Input Files](Input-Files) section to prepare your own genomes.
