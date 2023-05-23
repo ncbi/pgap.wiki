@@ -1,5 +1,5 @@
 To annotate a genome with PGAP using the instructions in [Quick Start](Quick-Start), you need: 
-* The binomial name or the genus for the sequenced organism. This identifier must be valid in NCBI Taxonomy (see [Taxonomy information](#Taxonomy-information) for how to find out if the name is valid). If you are unsure about the organism assignment, provide your best guess and use the flags `--taxcheck` and `--auto-correct-tax`, so the organism provided is verified by [ANI](Taxonomy-Check) and corrected as needed, prior to running the annotation.
+* The binomial name or the genus for the sequenced organism. This identifier must be valid in NCBI Taxonomy (see [Taxonomy information](#Taxonomy-information) for how to find out if the name is valid). If you are unsure about the organism assignment, provide your best guess and use the flags `--taxcheck` and `--auto-correct-tax`, so the organism provided is verified by [ANI](https://github.com/ncbi/pgap/wiki/Taxonomy-Check) and corrected as needed, prior to running the annotation.
 * The sequence for the [genome in fasta format](#Genome-assembly-sequence-file)
 
 You can provide this information in two ways, depending on your needs:
@@ -7,7 +7,9 @@ You can provide this information in two ways, depending on your needs:
 Convenient if you do not intent to submit the annotated genome to GenBank, and do not need to have metadata information added to the annotated genome and genes. \
 Pass the path to the genome assembly sequence file (`-g <fasta>`) and the organism name (`-s '<organism_name>'`) to the `pgap.py` script:
 
-`$ ./pgap.py [optional flags] -r|n -o <results> -g <fasta> -s '<organism_name>'`
+```
+$ ./pgap.py [optional flags] -r|n -o <results> -g <fasta> -s '<organism_name>'
+```
 
 ### Annotation for submission to GenBank
 In order to produce submission-ready annotation, at a minimum, contact info and authors need to be provided so they can be incorporated into the annotated files. For this use case, prepare three files:
@@ -19,7 +21,9 @@ Read below to learn what these files should contain.
 
 Then run:
 
-`$ ./pgap.py [optional flags] -r|n -o <results> <generic.yaml>`
+```
+$ ./pgap.py [optional flags] -r|n -o <results> <generic.yaml>
+```
 
 
 ## Genome assembly sequence file
