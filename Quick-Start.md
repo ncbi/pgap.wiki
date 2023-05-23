@@ -47,7 +47,7 @@ $ ./pgap.py -r -o <results> -g <fasta> -s '<organism_name>'
 ```
 
 ### Annotation for GenBank submission:
-To produce an annotation that is suitable for submission to GenBank, more information is needed, and you will need to provide three input files, all in the same directory. Instructions for preparing your data are in the [Input Files](#Input-Files) section.
+To produce an annotation that is suitable for submission to GenBank, more information is needed, and you will need to provide three input files, all in the same directory. Instructions for preparing your data are in the [Input Files](https://github.com/ncbi/pgap/wiki/Input-Files) section.
 - The multifasta file for the genome
 - A YAML file containing metadata
 - A YAML file that describes the pipeline inputs, including the above two files, <generic.yaml>
