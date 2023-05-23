@@ -34,20 +34,26 @@ $ ./pgap.py --update # required files are downloaded and extracted
 ```
 Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
 ```shell
-$ ./pgap.py -r -o mg37_results $HOME/.pgap/test_genomes/MG37/input.yaml # watch the progress reports and wait for some time.]
+$ ./pgap.py -r -o mg37_results -g .pgap/test_genomes/MG37/ASM2732v1.annotation.nucleotide.1.fasta -s 'Mycoplasmoides genitalium'
 ```
 
 Output will be located in the `mg37_results` subdirectory as specified by the `-o` flag. If that directory exists, then a new directory will be created, with a version number appended.
 
 ## Bring Your Own Data
+### Annotation for your own use:
+To run this pipeline using your own genomes, you will need, at a minimum, the multifasta file for the genome, and the associated organism name (genus or genus species).
+```
+$ ./pgap.py -r -o <results> -g <fasta> -s '<organism_name>'
+```
 
-To run this pipeline using your own genomes, you will need three input
-files, all in the same directory. Instructions for preparing your data are in the [Input
-Files](Input-Files) section.
-
-1. A fasta file.
-1. A YAML file containing metadata (usually called `submol.yaml`).
-1. A YAML file that describes the pipeline inputs, including the above two files.
+### Annotation for GenBank submission:
+To produce an annotation that is suitable for submission to GenBank, more information is needed, and you will need to provide three input files, all in the same directory. Instructions for preparing your data are in the [Input Files](#Input-Files) section.
+- The multifasta file for the genome
+- A YAML file containing metadata
+- A YAML file that describes the pipeline inputs, including the above two files, <generic.yaml>
+```
+$ ./pgap.py -r -o <results> <generic.yaml>
+```
 
 ## Useful options
 
@@ -55,11 +61,13 @@ To get a complete list of options, use the `-h` flag. However, here are some not
 
 | Command | Description |
 | ------- | ----------- |
-| `-r, --report-usage-true`  | Report to NCBI whenever the pipeline is run. |
-| `-n, --report-usage-false` | Do not report to NCBI. |
-| `-o path, --output path`   | Output directory to be created, which may include a full path. |
-| `--ignore-all-errors`      | Ignore errors from quality control analysis, in order to obtain a draft annotation. |
-| `--no-internet`            | Disable internet access for all programs in pipeline. |
+| `-g <path>, --genome <path>` |Path to genomic fasta |
+| `-s 'organism', --organism 'organism'`|Binomial name |
+| `-r, --report-usage-true`  | Report anonymized usage metadata to NCBI |
+| `-n, --report-usage-false` | Do not report anonymized usage metadata to NCBI |
+| `-o <path>, --output <path>`   | Output directory to be created, which may include a full path |
+| `--ignore-all-errors`      | Ignore errors from quality control analysis, in order to obtain a draft annotation |
+| `--no-internet`            | Disable internet access for all programs in pipeline |
 | `-D <path>, --docker <path>` | Docker-compatible executable (e.g. docker, podman, singularity), which may include a full path like /usr/bin/docker |
 | `--taxcheck`               | Also calculate the Average Nucleotide Identity to type assemblies |
 | `--taxcheck-only`          | Only calculate the Average Nucleotide Identity to type assemblies, do not run PGAP|
