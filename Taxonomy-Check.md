@@ -78,7 +78,7 @@ The same data as ani-tax-report.txt, but in XML format.
 # Example reports
 Example of a MISSASSIGNED report:
 ```
-ANI report for assembly: my_gc_assm_name
+ANI report for assembly: <fasta_file_name>
 Submitted organism: Rickettsia hoogstraalii (taxid = 467174, rank = species, lineage = Bacteria; Proteobacteria; Alphaproteobacteria; Rickettsiales; Rickettsiaceae; Rickettsieae; Rickettsia; spotted fever group)
 Predicted organism: Rickettsia japonica (taxid = 35790, rank = species, lineage = Bacteria; Proteobacteria; Alphaproteobacteria; Rickettsiales; Rickettsiaceae; Rickettsieae; Rickettsia; spotted fever group)
 Submitted organism has type: Yes
@@ -108,7 +108,7 @@ In the above example, the organism was declared by the submitter to be
 
 Example of a CONTAMINATED report:
 ```
-ANI report for assembly: my_gc_assm_name
+ANI report for assembly: <fasta_file_name>
 Submitted organism: Staphylococcus aureus (taxid = 1280, rank = species, lineage = Bacteria; Firmicutes; Bacilli; Bacillales; Staphylococcaceae; Staphylococcus)
 Predicted organism: Staphylococcus aureus (taxid = 1280, rank = species, lineage = Bacteria; Firmicutes; Bacilli; Bacillales; Staphylococcaceae; Staphylococcus)
 Submitted organism has type: Yes
