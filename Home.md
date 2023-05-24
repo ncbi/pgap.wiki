@@ -58,6 +58,10 @@ Int J Syst Evol Microbiol. 2018 Jul;68(7):2386-2392.
 Lomsadze A, Gemayel K, Tang S, Borodovsky M.\
 Genome Research. 2018; 28(7):1079-1089.
 
+### CheckM
+
+[CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes](https://pubmed.ncbi.nlm.nih.gov/25977477/) Parks DH, Imelfort M, Skennerton CT, Hugenholtz P, Tyson GW. Genome Research. 2015; 25(7):1043-1055.
+
 ### TIGRFAMs
 
 [TIGRFAMs: a protein family resource for the functional identification of proteins.](https://www.ncbi.nlm.nih.gov/pubmed/11125044)\
@@ -108,6 +112,11 @@ licensing terms of the respective license holders.
 GeneMarkS-2+ is distributed as part of PGAP with limited rights of use
 and redistribution from the Georgia Tech Research Corporation. See the
 [full text of the license](GeneMarkS_Software_License.txt).
+
+### CheckM
+GNU General Public License v3.0
+
+Permissions of this strong copyleft license are conditioned on making available complete source code of licensed works and modifications, which include larger works using a licensed work, under the same license. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights. See the [full text of the license](Check-M-license.txt).
 
 ### TIGRFAMs
 
