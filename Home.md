@@ -60,7 +60,9 @@ Genome Research. 2018; 28(7):1079-1089.
 
 ### CheckM
 
-[CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes](https://pubmed.ncbi.nlm.nih.gov/25977477/) Parks DH, Imelfort M, Skennerton CT, Hugenholtz P, Tyson GW. Genome Research. 2015; 25(7):1043-1055.
+[CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes](https://pubmed.ncbi.nlm.nih.gov/25977477/)\
+Parks DH, Imelfort M, Skennerton CT, Hugenholtz P, Tyson GW.\
+Genome Research. 2015; 25(7):1043-1055.
 
 ### TIGRFAMs
 
@@ -114,6 +116,7 @@ and redistribution from the Georgia Tech Research Corporation. See the
 [full text of the license](GeneMarkS_Software_License.txt).
 
 ### CheckM
+
 GNU General Public License v3.0
 
 Permissions of this strong copyleft license are conditioned on making available complete source code of licensed works and modifications, which include larger works using a licensed work, under the same license. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights. See the [full text of the license](Check-M-license.txt).
