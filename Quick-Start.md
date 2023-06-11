@@ -34,7 +34,8 @@ $ ./pgap.py --update # required files are downloaded and extracted
 ```
 Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
 ```shell
-$ ./pgap.py -r -o mg37_results -g .pgap/test_genomes/MG37/ASM2732v1.annotation.nucleotide.1.fasta -s 'Mycoplasmoides genitalium'
+$ cp  $HOME/.pgap/test_genomes/MG37/ASM2732v1.annotation.nucleotide.1.fasta .
+$ ./pgap.py -r -o mg37_results -g ASM2732v1.annotation.nucleotide.1.fasta -s 'Mycoplasmoides genitalium'
 ```
 
 Output will be located in the `mg37_results` subdirectory as specified by the `-o` flag. If that directory exists, then a new directory will be created, with a version number appended.
