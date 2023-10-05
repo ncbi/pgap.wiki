@@ -34,11 +34,10 @@ $ ./pgap.py --update # required files are downloaded and extracted
 ```
 Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
 ```shell
-$ cp  $HOME/.pgap/test_genomes/MG37/ASM2732v1.annotation.nucleotide.1.fasta .
-$ ./pgap.py -r -o mg37_results -g ASM2732v1.annotation.nucleotide.1.fasta -s 'Mycoplasmoides genitalium'
+$ ./pgap.py -r -o mg37_results -g $HOME/.pgap/test_genomes/MG37/ASM2732v1.annotation.nucleotide.1.fasta -s 'Mycoplasmoides genitalium'
 ```
 
-Output will be located in the `mg37_results` subdirectory as specified by the `-o` flag. If that directory exists, then a new directory will be created, with a version number appended.
+Output will be located in the `mg37_results` subdirectory as specified by the `-o` flag.
 
 ## Bring Your Own Data
 ### Annotation for your own use:
@@ -63,7 +62,7 @@ To get a complete list of options, use the `-h` flag. However, here are some not
 | Command | Description |
 | ------- | ----------- |
 | `-g <path>, --genome <path>` |Path to genomic fasta |
-| `-s 'organism', --organism 'organism'`|Binomial name |
+| `-s 'organism', --organism 'organism'`|Genus, or genus species |
 | `-r, --report-usage-true`  | Report anonymized usage metadata to NCBI |
 | `-n, --report-usage-false` | Do not report anonymized usage metadata to NCBI |
 | `-o <path>, --output <path>`   | Output directory to be created, which may include a full path |
