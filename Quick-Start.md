@@ -32,7 +32,7 @@ Install the pipeline. By default it will install in `$HOME/.pgap`, but this loca
 $ chmod +x pgap.py
 $ ./pgap.py --update # required files are downloaded and extracted
 ```
-Run the pipeline on the Mycoplasma genitalium genome provided with the installation:
+Run the pipeline on the Mycoplasmoides genitalium genome provided with the installation:
 ```shell
 $ ./pgap.py -r -o mg37_results -g $HOME/.pgap/test_genomes/MG37/ASM2732v1.annotation.nucleotide.1.fasta -s 'Mycoplasmoides genitalium'
 ```
