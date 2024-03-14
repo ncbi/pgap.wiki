@@ -1,11 +1,11 @@
 # Table of Contents
 * [Home](Home)
+* [FAQs](FAQ)
 * [Quick Start](Quick-Start)
+* [Installation](Installation)
 * [Input Files](Input-Files)
 * [Output Files](Output-Files)
 * [Taxonomy Check](Taxonomy-Check)
-* [Installation](Installation)
-* [FAQs](FAQ)
 * [References](References)
+* [Third-party tools](Third‐party-tools)
 * [Licensing Terms](Licensing-Terms)
-
