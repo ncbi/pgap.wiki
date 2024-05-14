@@ -62,16 +62,30 @@ Confidence HIGH: the ANI criteria meets the expected cutoff (96% for most prokar
 Confidence LOW: the ANI criteria does not meet the expected cutoff, but has provided the best prediction possible based on currently available
 data.
 - **ANI statistics**:
-A table with the following columns
-   - Percent identity: the percent identity the submitted sequence has to a public type strain sequence of a different species.
-   - (Query coverage, Subject coverage): The percent coverage of the query (submitted sequence)
-to the subject (public type strain), and the percent coverage of the subject (public type
-strain) to the query (submitted sequence) respectively
-   - GenBank assembly ID: identifier for the GenBank assembly used in comparison.
-   - Organism name: The organism name of the public type strain used for comparison.
-   - Assembly accession, assembly name: The assembly accession and assembly name of the public type strain used for
-comparison.
-
+A table with the following columns:
+1. ANI
+       The average nucleotide identity (ANI) of the assembly to the assembly
+       from type material, expressed as a percentage
+2. (Coverages)
+       query coverage: coverage of the assembly by the assembly from type
+       material, expressed as a percentage
+       subject coverage: coverage of the assembly from type material by the
+       assembly, expressed as a percentage
+3. NewSeq
+       the count of bases in the assembly best assigned to the assembly from
+	   type material
+4. CntmSeq
+       the portion of NewSeq allocated for purposes of evaluating contamination
+5. Flg
+       annotations for assembly from type material; C = contaminant; 
+	   E = effectively published; T = trusted species
+6. Assembly
+       GenBank release id of the assembly from type material
+7. Organism 
+       taxonomic name of the assembly from type material
+8. (assembly_accession, assembly_name)
+       GenBank assembly accession and assembly name of the assembly from type
+       material
 ## ani-tax-report.xml
 The same data as ani-tax-report.txt, but in XML format.
 
