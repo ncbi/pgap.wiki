@@ -45,6 +45,23 @@ To run this pipeline using your own genomes, you will need, at a minimum, the mu
 ```
 $ ./pgap.py -r -o <results> -g <fasta> -s '<organism_name>'
 ```
+After successful completion the output directory <results> will contain the following files:
+
+* *.fasta - nucleotide FASTA file that you supplied
+* ani-tax-report.txt - ANI report in text format
+* ani-tax-report.xml - ANI report in XML format for machine processing
+* annot-gb.ent - ASN.1 file in Seq-entry genbank format
+* annot.faa - FASTA file with all proteins
+* annot.fna - FASTA file with all nucleotides (note the file might be slightly normalized compared to your input nucleotide FASTA file)
+* annot.gbk - annotations in flatfile format
+* annot.gff - annotations in GFF3 format
+* annot.sqn - ASN.1 file in Seq-submit format
+* annot_cds_from_genomic.fna - FASTA file with nucleotide sequences of all coding regions
+* annot_translated_cds.faa - FASTA file with translated sequences of all coding regions
+* annot_with_genomic_fasta.gff - file combining annotations in GFF format and nucleotide sequence in FASTA format used in some third party applications, like Roary
+* checkm.txt - CheckM output for this genome
+* cwltool.log - CWL tool log that could be instrumental for post mortem analysis of failures
+* fastaval.xml - XML file with validation results for input FASTA file
 
 ### Annotation for GenBank submission:
 To produce an annotation that is suitable for submission to GenBank, more information is needed, and you will need to provide three input files, all in the same directory. Instructions for preparing your data are in the [Input Files](https://github.com/ncbi/pgap/wiki/Input-Files) section.
