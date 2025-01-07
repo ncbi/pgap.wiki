@@ -3,14 +3,14 @@ This guide is intended to quickly get you up and running with PGAP. If you have 
 ## Requirements
 
 To run the PGAP pipeline you will need:
-* Python (version 3.6 or higher), 
+* Python (version 3.11 or higher), 
 * the ability to run Docker (see https://docs.docker.com/install/ if it is not already installed), Singularity, or Podman
 * about 100GB of storage for the supplemental data and working space,
 * and 2GB-4GB of memory available per CPU used by your container.
 * The CPU must have SSE 4.2 support (released in 2008).
 
 ## To Note
-Our software development and the bulk of our testing is conducted in Docker containers on single 8 CPU 32 GB RAM and 16 CPU 64 GB RAM Linux CentOS 7 machines. We have limited experience executing in non-Docker containers (Singularity or Podman) or on Mac and Windows machines. We do not have the resources to help troubleshoot issues with these platforms, or with running PGAP on distributed compute clusters.
+Our software development and the bulk of our testing is conducted in Docker containers on single 8 CPU 32 GB RAM and 16 CPU 64 GB RAM AlmaLinux 8 machines. We have limited experience executing in non-Docker containers (Singularity or Podman) or on Mac and Windows machines. We do not have the resources to help troubleshoot issues with these platforms, or with running PGAP on distributed compute clusters.
  
 Before opening an [Issue](https://github.com/ncbi/pgap/issues), please test your installation with the Mycoplasma genitalium genome distributed with the software (MG37), as described below, to verify that your platform is configured correctly. If this test doesn't succeed, try reinstalling fresh. Please also consult the [FAQs](https://github.com/ncbi/pgap/wiki/FAQ).
 
