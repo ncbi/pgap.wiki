@@ -13,7 +13,7 @@ $ docker run hello-world
 
 **Can I run under MacOS or Windows?**
 
-> Although Linux is our primary development platform, we have run under other operating systems using [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py). You will still need Python 3.6 or greater, and Docker. Ensure that Docker is running with Linux support enabled. See this [blog post](https://blog.docker.com/2016/03/docker-for-mac-windows-beta/) for more information. Note that for both Windows and OSX you might need to increase the default amount of memory available to the Docker containers. Please see the runtime resource requirements above.
+> Yes. You will still need Python 3.6 or greater, and Docker.
 
 **Do I need network access?**
 
