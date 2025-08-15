@@ -20,8 +20,3 @@ annotation of Enzyme Commission numbers and Gene Ontology terms. Post-annotation
 The workflow provided here also offers the option to confirm or correct the organism associated with the genome assembly prior to starting the annotation, using the [Average Nucleotide Identity tool](https://pubmed.ncbi.nlm.nih.gov/29792589/).
 
 Get started by watching this [webinar](https://www.youtube.com/watch?v=pNn_-_46lpI)!
-
-| Need to assemble the genome too? Use [RAPT](https://github.com/ncbi/rapt) for producing an annotated genome starting from short reads|
-| --- |
-
-
