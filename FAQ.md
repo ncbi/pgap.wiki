@@ -1,6 +1,6 @@
 **Does Docker need to be installed on my machine?**
 
-> Not necessarily. You need Docker or Docker-compatible software, such as Singularity or Podman. By default the pipeline runs in a Docker container. If you wish to use a compatible container technology instead, provide the path to [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) with the parameter `--docker <path>`. 
+> Not necessarily. You need Docker or Docker-compatible software, such as Singularity/Apptainer or Podman. By default the pipeline runs in a Docker container. If you wish to use a compatible container technology instead, provide the path to [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) with the parameter `--docker <path>`. 
 > If, you wish to execute in Docker, follow the appropriate instructions at https://docs.docker.com/install/ for your distribution. Once it is installed, please ensure you can successfully execute the following command to test your configuration:
 
 ```shell
@@ -31,11 +31,11 @@ export PGAP_INPUT_DIR=/network/accessible/directory
 
 > Maybe. While nothing in the software intentionally prevents use on a cluster, we cannot provide assistance for this use case, given the additional complexity. Feel free to try and tell us about your experience. Be aware that internet access is usually unavailable on clustered environments, so you may need to turn on the `--no-internet` option in [pgap.py](https://github.com/ncbi/pgap/raw/prod/scripts/pgap.py) (see above).
 
-**Changing --cpu and --memory has no effect. What can I do?** 
-> This is mostly fixed in release 2021-01-11.build5132. The value provided to the `--cpu` parameter is now correctly passed to the container, whether Docker, Podman or Singularity. Memory limits (provided with `--memory`) are now supported for Docker and Podman, but not for Singularity.
+**Changing --cpus and --memory has no effect. What can I do?** 
+> This is mostly fixed in release 2021-01-11.build5132. The value provided to the `--cpus` parameter is now correctly passed to the container, whether Docker, Podman or Singularity/Apptainer. Memory limits (provided with `--memory`) are now supported for Docker and Podman, but not for Singularity/Apptainer.
 
-**Do you provide PGAP as Singularity images?**
-> No. Unfortunately, we cannot provide direct Singularity support at this time, due to lack of expertise and competing priorities. We are able to host files (on FTP/HTTP, AWS S3, and GCS storage) and host Docker images on DockerHub. If the community is able to provide us instructions for supporting Singularity images under that constraint, we will be happy to follow up.
+**Do you provide PGAP as Singularity/Apptainer images?**
+> No. Unfortunately, we cannot provide direct Singularity/Apptainer support at this time, due to lack of expertise and competing priorities. We are able to host files (on FTP/HTTP, AWS S3, and GCS storage) and host Docker images on DockerHub. If the community is able to provide us instructions for supporting Singularity/Apptainer images under that constraint, we will be happy to follow up.
 
 **How long does PGAP take to run?**
 > It largely depends on the size of the genome and the number of CPUs. In our hands, the _Mycoplasma genitalium_ genome (0.58 Mb) distributed with the software takes about 1.5 hour, and a 5.7 Mb E.coli genome takes about 6.75 hours on a AWS m5.2xlarge instance (8 CPU and 32 GB RAM).
