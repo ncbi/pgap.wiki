@@ -163,9 +163,9 @@ Important! Please do not use empty fields.
 
 How to find if your organism of interest is registered in NCBI taxonomy?
 
-1. Go to [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)
-1. Enter the organism name in the search box and press Search
-1. Click on the result
+1. Go to [NCBI Datasets Taxonomy](https://www.ncbi.nlm.nih.gov/datasets/taxonomy/)
+1. Enter the organism name in the taxon search box
+1. Select the matching organism from the suggestions to open its Taxonomy page
 1. Verify that the rank is 'genus' or more specific
 
 ## Note about locus tags
